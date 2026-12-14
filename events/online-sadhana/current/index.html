@@ -124,7 +124,7 @@ footer .small{margin-top:1.8rem;font-size:1rem;color:#B9C3E4}
     <h1>End of Year Yajnas Connection</h1>
     <p class="lead">The winter yajna season has begun. Connect with it online, through mantra sadhana and story readings, as the moon grows full.</p>
     <ol class="sky" id="sky" aria-label="The moon from 12 to 24 December 2026"></ol>
-    <p class="key">December 2026. The underlined days: Satchandi sadhana until the 16th, then Ganesha Aradhana until the 19th. The moon <span data-25="was">is</span> full by the 24th.</p>
+    <p class="key">December 2026. The underlined days: Satchandi sadhana 12 to 16, Ganesha Aradhana 17 and 18, Yoga Purnima 19 to 23. The moon <span data-25="was">is</span> full by the 24th.</p>
     <div class="next">
       <div aria-live="polite">
         <p id="nextLabel">Satchandi sadhana, 12 to 16 December</p>
@@ -171,21 +171,29 @@ footer .small{margin-top:1.8rem;font-size:1rem;color:#B9C3E4}
   </section>
 
   <section class="program calm" id="ganesha">
-    <div class="head"><i data-moon=".5"></i><div><h2>Ganesha Aradhana</h2><p class="when">Thursday 17 to Saturday 19 December</p></div></div>
+    <div class="head"><i data-moon=".5"></i><div><h2>Ganesha Aradhana</h2><p class="when">Thursday 17 and Friday 18 December</p></div></div>
     <div class="body">
-      <p><span data-20="Three days of mantra sadhana, with the Ganesha Atharvashirsha and other mantras to Ganesha, and a story reading in the evening.">Three days. We will chant the Ganesha Atharvashirsha and other mantras to Ganesha, with a story reading in the evening.</span></p>
-      <h3><span data-20="Recordings">Timings</span></h3>
-      <p class="place" data-20=""><label for="zone2">Show times for</label> <select id="zone2" class="zone"></select></p>
+      <p><span data-19="Two days of mantra sadhana, with the Ganesha Atharvashirsha and other mantras to Ganesha, and a story reading in the evening.">Two days. We will chant the Ganesha Atharvashirsha and other mantras to Ganesha, with a story reading in the evening.</span></p>
+      <h3><span data-19="Recordings">Timings</span></h3>
+      <p class="place" data-19=""><label for="zone2">Show times for</label> <select id="zone2" class="zone"></select></p>
       <table>
         <thead><tr><th scope="col">Day in Nepal</th><th scope="col">Mantra sadhana</th><th scope="col">Story reading</th></tr></thead>
-        <tbody id="gdays"><tr><td colspan="3">Mantra sadhana 07:15 to 08:00 and reading 19:45 to 20:15, Nepal time (GMT +5:45), every day until 19 December.</td></tr></tbody>
+        <tbody id="gdays"><tr><td colspan="3">Mantra sadhana 07:15 to 08:00 and reading 19:45 to 20:15, Nepal time (GMT +5:45), on both days.</td></tr></tbody>
       </table>
     </div>
   </section>
 
   <section class="program calm" id="purnima">
-    <div class="head"><i data-moon="1"></i><div><h2>Yoga Purnima Mahayajna</h2><p class="when">Five days</p></div></div>
-    <div class="body"><p>Dates and timings will be here as they come closer.</p></div>
+    <div class="head"><i data-moon="1"></i><div><h2>Yoga Purnima Mahayajna</h2><p class="when">Saturday 19 to Wednesday 23 December</p></div></div>
+    <div class="body">
+      <p>Five days of mantra sadhana and story readings, to connect with the Yoga Purnima Mahayajna.</p>
+      <h3><span data-24="Recordings">Timings</span></h3>
+      <p class="place" data-24=""><label for="zone3">Show times for</label> <select id="zone3" class="zone"></select></p>
+      <table>
+        <thead><tr><th scope="col">Day in Nepal</th><th scope="col">Mantra sadhana</th><th scope="col">Story reading</th></tr></thead>
+        <tbody id="pdays"><tr><td colspan="3">Mantra sadhana 07:15 to 08:00 and reading 19:45 to 20:15, Nepal time (GMT +5:45), every day until 23 December.</td></tr></tbody>
+      </table>
+    </div>
   </section>
 </main>
 
@@ -212,11 +220,16 @@ const DAYS=[
   {d:16,m:['07:15','08:00'],r:['19:45','20:15']}];
 const GANESHA=[
   {d:17,m:['07:15','08:00'],r:['19:45','20:15']},
-  {d:18,m:['07:15','08:00'],r:['19:45','20:15']},
-  {d:19,m:['07:15','08:00'],r:['19:45','20:15']}];
+  {d:18,m:['07:15','08:00'],r:['19:45','20:15']}];
+const PURNIMA=[
+  {d:19,m:['07:15','08:00'],r:['19:45','20:15']},
+  {d:20,m:['07:15','08:00'],r:['19:45','20:15']},
+  {d:21,m:['07:15','08:00'],r:['19:45','20:15']},
+  {d:22,m:['07:15','08:00'],r:['19:45','20:15']},
+  {d:23,m:['07:15','08:00'],r:['19:45','20:15']}];
 // lit part of the moon on the evenings of 12 to 24 December (computed)
 const LIT=[0.106,0.171,0.248,0.336,0.431,0.533,0.636,0.737,0.829,0.908,0.965,0.996,0.997];
-// wording that changes by itself: data-17="were" on a tag replaces its text from 17 December, data-20 and data-25 from those days
+// wording that changes by itself: data-17="were" on a tag replaces its text from 17 December, data-19, data-24 and data-25 from those days
 // (midnight in Nepal); an empty one hides the tag
 // --------------------------------------------------------------------------------------------------
 const $=s=>document.querySelector(s);
@@ -231,7 +244,7 @@ const test=new URLSearchParams(location.search).get('now'), now=()=>test?new Dat
 const at=(d,t)=>new Date(`2026-12-${d}T${t}:00+05:45`);
 const nepalDay=()=>+new Intl.DateTimeFormat('en',{timeZone:'Asia/Kathmandu',day:'numeric'}).format(now());
 const inDec=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Kathmandu',year:'numeric',month:'2-digit'}).format(now())==='2026-12';
-$('#sky').innerHTML=LIT.map((k,i)=>{const d=12+i;return `<li style="--n:${i}" class="${d<20?'on':''} ${inDec()&&d===nepalDay()?'today':''}">${moon(k)}<span>${d}</span></li>`}).join('');
+$('#sky').innerHTML=LIT.map((k,i)=>{const d=12+i;return `<li style="--n:${i}" class="${d<24?'on':''} ${inDec()&&d===nepalDay()?'today':''}">${moon(k)}<span>${d}</span></li>`}).join('');
 
 const own=Intl.DateTimeFormat().resolvedOptions().timeZone;
 const ZONES=[[own,`My time (${/Kat(h)?mandu/.test(own)?'Nepal':own.split('/').pop().replace(/_/g,' ')})`],['Asia/Kathmandu','Nepal'],['Asia/Kolkata','India'],['Australia/Sydney','Sydney'],
@@ -246,9 +259,9 @@ const tz=(x,z,l,s)=>new Intl.DateTimeFormat(l,{timeZone:z,timeZoneName:s}).forma
 const off=(x,z)=>tz(x,z,'en-US','shortOffset');
 const code=(x,z)=>CODES[z]||['en-US','en-AU','en-GB'].map(l=>tz(x,z,l,'short')).find(c=>!/\d/.test(c))||off(x,z);
 const list=(P,days)=>days.flatMap(D=>[['Mantra sadhana',D.m],['Story reading',D.r]].map(([n,s])=>({P,n,a:at(D.d,s[0]),b:at(D.d,s[1]),rec:s[2]})));
-const sat=list('Satchandi Mahayajna',DAYS),gan=list('Ganesha Aradhana',GANESHA),all=[...sat,...gan];
+const sat=list('Satchandi Mahayajna',DAYS),gan=list('Ganesha Aradhana',GANESHA),pur=list('Yoga Purnima Mahayajna',PURNIMA),all=[...sat,...gan,...pur];
 
-function tense(){for(const d of [17,20,25]) if(now()>=at(d,'00:00')) document.querySelectorAll(`[data-${d}]`).forEach(e=>{
+function tense(){for(const d of [17,19,24,25]) if(now()>=at(d,'00:00')) document.querySelectorAll(`[data-${d}]`).forEach(e=>{
   const w=e.getAttribute('data-'+d); if(w) e.textContent=w; else e.hidden=true})}
 
 function draw(){
@@ -259,7 +272,7 @@ function draw(){
     if(s.b>t) return `<td class="${s===next?'up':''}">${when}${s===next?`<br><span>${s.a>t?'Next session':'Happening now'}</span>`:''}</td>`;
     return `<td>${s.rec?`<a href="${s.rec}">Watch the recording</a>`:'<span>Recording coming soon</span>'}</td>`};
   const rows=(days,S)=>days.map((D,i)=>`<tr><th scope="row"><b>Day ${i+1}</b><span>${day(at(D.d,'12:00'),'Asia/Kathmandu')} Dec</span></th>${cell(S[2*i])}${cell(S[2*i+1])}</tr>`).join('');
-  $('#days').innerHTML=rows(DAYS,sat); $('#gdays').innerHTML=rows(GANESHA,gan);
+  $('#days').innerHTML=rows(DAYS,sat); $('#gdays').innerHTML=rows(GANESHA,gan); $('#pdays').innerHTML=rows(PURNIMA,pur);
   if(next){
     const min=Math.round((next.a-t)/6e4),h=Math.floor(min/60),d=Math.floor(h/24);
     const left=min<=0?'happening now':'next session in '+(d?`${d} day${d>1?'s':''} ${h%24} h`:h?`${h} h ${min%60} min`:`${min} min`);
@@ -267,8 +280,8 @@ function draw(){
     $('#nextLabel').textContent=next.P+': '+left;
     $('#nextWhat').textContent=`${next.n}, ${day(next.a,z,{weekday:'long'})} ${hm(next.a,z)} to ${hm(next.b,z)} ${code(next.a,z)}, ${place}`;
   }else{
-    $('#nextLabel').textContent='The Satchandi and Ganesha sadhanas are complete';
-    $('#nextWhat').textContent='Yoga Purnima Mahayajna, dates to come';
+    $('#nextLabel').textContent='The sadhanas of this season are complete';
+    $('#nextWhat').textContent='The recordings are below';
   }}
 zones.forEach(s=>s.addEventListener('change',()=>{zones.forEach(o=>o.value=s.value);draw()})); draw(); setInterval(draw,30000);
 
