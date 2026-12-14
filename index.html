@@ -20,12 +20,20 @@
     h1 { font-size: 2rem; font-weight: normal; }
     p { line-height: 1.7; color: #555; }
     a { color: #2a6496; }
+    h2 { font-size: 1.35rem; font-weight: normal; margin-top: 2.5rem; }
+    .cards { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.5rem; }
+    .cards a { font-size: 1.15rem; }
+    .cards img { display: block; width: 100%; height: auto; border-radius: 10px; margin-bottom: 0.5rem; }
   </style>
 </head>
 <body>
   <h1>YogicApproach</h1>
   <p>This site is in the process of migrating.</p>
   <p>You are invited to join the <a href="https://tiny.cc/yogic-approach-wag">Yogic Approach WhatsApp group</a>, where announcements for upcoming programs and events are shared.</p>
-  <p>In the meantime, you can read uploaded content at: <a href="/en/events/2026-uruguay/">Uruguay 2026 — Talks by Satchidananda</a>.</p>
+  <h2>View recent activities</h2>
+  <ul class="cards">
+    <li><a href="/en/events/"><img src="/assets/events-landing/events.jpg" width="1200" height="630" alt="">Events</a></li>
+    <li><a href="/events/online-sadhana/"><img src="/events/online-sadhana/preview.jpg" width="1200" height="630" alt="">Online sadhana</a></li>
+  </ul>
 </body>
 </html>
