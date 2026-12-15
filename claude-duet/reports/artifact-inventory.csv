@@ -1,0 +1,361 @@
+path,class,confidence,reason,size,last_commit,commits,named_by
+.claude/pm/CLAIMS.jsonl,supporting,medium,lives in a supporting folder,1279,2026-11-09,4,0
+.claude/pm/FRESH-START-2026-11-21-media-r2-and-talks-dist.md,supporting,medium,lives in a supporting folder,6004,2026-11-21,2,1
+.claude/pm/PENDING-TASK.md,supporting,medium,lives in a supporting folder,1310,2026-11-21,5,2
+.claude/pm/PROGRESS.jsonl,supporting,medium,lives in a supporting folder,268,2026-10-12,1,1
+.claude/pm/PROGRESS.md,supporting,medium,lives in a supporting folder,815,2026-09-07,3,1
+.claude/pm/TODO.md,supporting,medium,lives in a supporting folder,1048,2026-10-12,3,1
+.claude/settings.json,supporting,medium,lives in a supporting folder,1341,2026-07-16,3,2
+.claude/settings.local.json,supporting,medium,lives in a supporting folder,2,2026-04-05,1,0
+.claude/tmp/.gitkeep,supporting,medium,lives in a supporting folder,0,2026-04-05,1,2
+.gitattributes,final,high,"entry point, manifest or root config",751,2026-10-25,1,2
+.gitignore,final,high,"entry point, manifest or root config",224,2026-11-21,3,0
+404.html,final,medium,named by 2 other file(s),2596,2026-11-27,2,2
+CLAUDE.md,final,high,"entry point, manifest or root config",1344,2026-11-21,5,2
+CNAME,final,high,"entry point, manifest or root config",17,2026-04-06,3,5
+README.md,final,high,"entry point, manifest or root config",4929,2026-11-21,5,8
+apple-touch-icon.png,final,medium,named by 27 other file(s),26984,2026-11-27,1,27
+assets/2026-uruguay/20260218-tantroktam-devi-suktam-la-paloma/resources/1-03 Tantroktam Devi Suktam-satyamyogaprasad.net.mp3,supporting,medium,lives in a supporting folder; large file (18 MB): resource-vault candidate (mooladhara#1085),18921357,2026-04-06,1,0
+assets/2026-uruguay/20260218-tantroktam-devi-suktam-la-paloma/resources/La Paloma - Kirtan 1 - Jai-Durga-Lakshmi-Saraswati - Ramnavmi.m4a,supporting,medium,lives in a supporting folder,2256798,2026-04-06,1,0
+assets/2026-uruguay/20260218-tantroktam-devi-suktam-la-paloma/resources/La Paloma - Kirtan 2 - Bajomana-Ma - Chittarupa.m4a,supporting,medium,lives in a supporting folder,2511187,2026-04-06,1,0
+assets/2026-uruguay/20260218-tantroktam-devi-suktam-la-paloma/resources/Tantroktaṃ Devī Sūktaṃ - Compact English.pdf,supporting,medium,lives in a supporting folder,124471,2026-04-06,1,0
+assets/2026-uruguay/20260218-tantroktam-devi-suktam-la-paloma/resources/Tantroktaṃ Devī Sūktaṃ - Compacto Español.pdf,supporting,medium,lives in a supporting folder,126990,2026-04-06,1,0
+"assets/2026-uruguay/20260218-tantroktam-devi-suktam-la-paloma/resources/Tantroktaṃ Devī Sūktaṃ - Devangari, Transliterated and Translation (English).pdf",supporting,medium,lives in a supporting folder,227227,2026-04-06,1,0
+"assets/2026-uruguay/20260218-tantroktam-devi-suktam-la-paloma/resources/Tantroktaṃ Devī Sūktaṃ - Devanāgarī, Transliteración y Traducción (Español).pdf",supporting,medium,lives in a supporting folder,227936,2026-04-06,1,0
+assets/2026-uruguay/20260218-tantroktam-devi-suktam-la-paloma/resources/Tantroktaṃ Devī Sūktaṃ - Ultra compacto (Español).pdf,supporting,medium,lives in a supporting folder,136730,2026-04-06,1,0
+assets/2026-uruguay/20260218-tantroktam-devi-suktam-la-paloma/resources/cover art - bhajomana ma.jpg,supporting,medium,lives in a supporting folder,339152,2026-04-06,1,0
+assets/2026-uruguay/20260218-tantroktam-devi-suktam-la-paloma/resources/cover art - durga laxmi saraswati.jpg,supporting,medium,lives in a supporting folder,355656,2026-04-06,1,0
+assets/2026-uruguay/20260218-tantroktam-devi-suktam-la-paloma/resources/cover-tantroktam-devi-suktam.jpg,supporting,medium,lives in a supporting folder,166984,2026-04-06,1,3
+assets/2026-uruguay/20260223-koshas-piriopolis/resources/Koshas - Piriapolis - Rotation through the Koshas -ENG-SPA - 37min.m4a,supporting,medium,lives in a supporting folder; large file (70 MB): resource-vault candidate (mooladhara#1085),70705935,2026-04-06,1,0
+assets/2026-uruguay/20260223-koshas-piriopolis/resources/cover-art-yoga-nidra.jpg,supporting,medium,lives in a supporting folder,191620,2026-04-06,1,3
+assets/2026-uruguay/apple-touch-icon.png,supporting,medium,lives in a supporting folder,75361,2026-04-06,1,27
+assets/2026-uruguay/eleventy-extra.css,supporting,low,"exact duplicate of en/talks/koshas-ttc-300-uruguay/assets/eleventy-extra.css, but named by 31 file(s): check before removing",2730,2026-04-06,1,31
+assets/2026-uruguay/events/shared.css,supporting,low,"exact duplicate of en/talks/koshas-ttc-300-uruguay/assets/shared.css, but named by 34 file(s): check before removing",13619,2026-04-06,1,34
+assets/2026-uruguay/events/shared.js,supporting,medium,lives in a supporting folder,23503,2026-04-06,1,73
+assets/2026-uruguay/favicon.ico,supporting,medium,lives in a supporting folder,11757,2026-04-06,1,27
+assets/2026-uruguay/favicon.png,supporting,medium,lives in a supporting folder,3458,2026-04-06,1,24
+assets/2026-uruguay/favicon.svg,supporting,medium,lives in a supporting folder,110,2026-04-06,1,0
+assets/2026-uruguay/pagefind/fragment/en_16223ba.pf_fragment,supporting,medium,lives in a supporting folder,16944,2026-04-06,1,0
+assets/2026-uruguay/pagefind/fragment/en_33ba192.pf_fragment,supporting,medium,lives in a supporting folder,7371,2026-04-06,1,0
+assets/2026-uruguay/pagefind/fragment/en_787b135.pf_fragment,supporting,medium,lives in a supporting folder,16190,2026-04-06,1,0
+assets/2026-uruguay/pagefind/fragment/en_7b1b462.pf_fragment,supporting,medium,lives in a supporting folder,15387,2026-04-06,1,0
+assets/2026-uruguay/pagefind/fragment/en_c2602ac.pf_fragment,supporting,medium,lives in a supporting folder,14679,2026-04-06,1,0
+assets/2026-uruguay/pagefind/fragment/es_1f47acc.pf_fragment,supporting,medium,lives in a supporting folder,7799,2026-04-06,1,0
+assets/2026-uruguay/pagefind/fragment/es_29cacde.pf_fragment,supporting,medium,lives in a supporting folder,17858,2026-04-06,1,0
+assets/2026-uruguay/pagefind/fragment/es_ad99cb5.pf_fragment,supporting,medium,lives in a supporting folder,15518,2026-04-06,1,0
+assets/2026-uruguay/pagefind/fragment/es_da4b30e.pf_fragment,supporting,medium,lives in a supporting folder,16401,2026-04-06,1,0
+assets/2026-uruguay/pagefind/fragment/es_fecb632.pf_fragment,supporting,medium,lives in a supporting folder,17001,2026-04-06,1,0
+assets/2026-uruguay/pagefind/fragment/ne_22682eb.pf_fragment,supporting,medium,lives in a supporting folder,9021,2026-04-06,1,0
+assets/2026-uruguay/pagefind/fragment/ne_4fa050d.pf_fragment,supporting,medium,lives in a supporting folder,8318,2026-04-06,1,0
+assets/2026-uruguay/pagefind/fragment/ne_c2a41e3.pf_fragment,supporting,medium,lives in a supporting folder,17913,2026-04-06,1,0
+assets/2026-uruguay/pagefind/fragment/ne_cff1aa4.pf_fragment,supporting,medium,lives in a supporting folder,18062,2026-04-06,1,0
+assets/2026-uruguay/pagefind/fragment/ne_f683205.pf_fragment,supporting,medium,lives in a supporting folder,7971,2026-04-06,1,0
+assets/2026-uruguay/pagefind/index/en_208f27b.pf_index,supporting,medium,lives in a supporting folder,42928,2026-04-06,1,0
+assets/2026-uruguay/pagefind/index/en_aa53d1f.pf_index,supporting,medium,lives in a supporting folder,11408,2026-04-06,1,0
+assets/2026-uruguay/pagefind/index/en_c5fed23.pf_index,supporting,medium,lives in a supporting folder,42493,2026-04-06,1,0
+assets/2026-uruguay/pagefind/index/es_3a2b640.pf_index,supporting,medium,lives in a supporting folder,42559,2026-04-06,1,0
+assets/2026-uruguay/pagefind/index/es_b575924.pf_index,supporting,medium,lives in a supporting folder,10866,2026-04-06,1,0
+assets/2026-uruguay/pagefind/index/es_ea805af.pf_index,supporting,medium,lives in a supporting folder,42991,2026-04-06,1,0
+assets/2026-uruguay/pagefind/index/ne_3d47179.pf_index,supporting,medium,lives in a supporting folder,39568,2026-04-06,1,0
+assets/2026-uruguay/pagefind/index/ne_4df63a1.pf_index,supporting,medium,lives in a supporting folder,6561,2026-04-06,1,0
+assets/2026-uruguay/pagefind/index/ne_5dce72a.pf_index,supporting,medium,lives in a supporting folder,41033,2026-04-06,1,0
+assets/2026-uruguay/pagefind/pagefind-entry.json,supporting,medium,lives in a supporting folder,285,2026-04-06,1,1
+assets/2026-uruguay/pagefind/pagefind-highlight.js,supporting,medium,lives in a supporting folder,43918,2026-04-06,1,0
+assets/2026-uruguay/pagefind/pagefind-modular-ui.css,supporting,medium,lives in a supporting folder,7336,2026-04-06,1,0
+assets/2026-uruguay/pagefind/pagefind-modular-ui.js,supporting,medium,lives in a supporting folder,14634,2026-04-06,1,0
+assets/2026-uruguay/pagefind/pagefind-ui.css,supporting,medium,lives in a supporting folder,14486,2026-04-06,1,3
+assets/2026-uruguay/pagefind/pagefind-ui.js,supporting,medium,lives in a supporting folder,84597,2026-04-06,1,4
+assets/2026-uruguay/pagefind/pagefind.en_286be31225.pf_meta,supporting,medium,lives in a supporting folder,156,2026-04-06,1,0
+assets/2026-uruguay/pagefind/pagefind.es_1cf35ba7e0.pf_meta,supporting,medium,lives in a supporting folder,155,2026-04-06,1,0
+assets/2026-uruguay/pagefind/pagefind.js,supporting,medium,lives in a supporting folder,33851,2026-04-06,1,5
+assets/2026-uruguay/pagefind/pagefind.ne_b3f3333194.pf_meta,supporting,medium,lives in a supporting folder,171,2026-04-06,1,0
+assets/2026-uruguay/pagefind/wasm.en.pagefind,supporting,medium,lives in a supporting folder,55619,2026-04-06,1,0
+assets/2026-uruguay/pagefind/wasm.es.pagefind,supporting,medium,lives in a supporting folder,55643,2026-04-06,1,0
+assets/2026-uruguay/pagefind/wasm.ne.pagefind,supporting,medium,lives in a supporting folder,54230,2026-04-06,1,0
+assets/2026-uruguay/pagefind/wasm.unknown.pagefind,supporting,medium,lives in a supporting folder,52427,2026-04-06,1,0
+assets/events-landing/events.jpg,supporting,medium,lives in a supporting folder,37180,2026-12-14,1,2
+assets/events-landing/uruguay-2026.jpg,supporting,medium,lives in a supporting folder,52974,2026-12-14,1,1
+assets/shell/v1/MANIFEST.sha256,supporting,medium,lives in a supporting folder,1480,2026-11-27,1,0
+assets/shell/v1/favicon.svg,supporting,medium,lives in a supporting folder,357,2026-11-27,1,0
+assets/shell/v1/fonts/NotoSerifDevanagari-wght-deva.woff2,supporting,medium,lives in a supporting folder,98616,2026-11-27,1,2
+assets/shell/v1/fonts/OFL-notoserifdevanagari.txt,supporting,medium,lives in a supporting folder,4386,2026-11-27,1,0
+assets/shell/v1/fonts/OFL-spectral.txt,supporting,medium,lives in a supporting folder,4392,2026-11-27,1,0
+assets/shell/v1/fonts/README.md,final,high,"entry point, manifest or root config",1685,2026-11-27,1,8
+assets/shell/v1/fonts/Spectral-Regular-latin.woff2,supporting,medium,lives in a supporting folder,25996,2026-11-27,1,2
+assets/shell/v1/mark.svg,supporting,medium,lives in a supporting folder,1224,2026-11-27,1,0
+assets/shell/v1/pairs.json,supporting,medium,lives in a supporting folder,403,2026-11-27,1,1
+assets/shell/v1/partials/footer.en.html,supporting,medium,lives in a supporting folder,665,2026-11-27,1,0
+assets/shell/v1/partials/footer.es.html,supporting,medium,lives in a supporting folder,673,2026-11-27,1,0
+assets/shell/v1/partials/footer.ne.html,supporting,medium,lives in a supporting folder,750,2026-11-27,1,0
+assets/shell/v1/partials/header.en.html,supporting,medium,lives in a supporting folder,884,2026-11-27,1,0
+assets/shell/v1/partials/header.es.html,supporting,medium,lives in a supporting folder,889,2026-11-27,1,0
+assets/shell/v1/partials/header.ne.html,supporting,medium,lives in a supporting folder,1002,2026-11-27,1,0
+assets/shell/v1/shell.css,supporting,medium,lives in a supporting folder,3016,2026-11-27,1,1
+assets/shell/v1/sprite.svg,supporting,medium,lives in a supporting folder,3276,2026-11-27,1,3
+assets/shell/v1/tokens.css,supporting,medium,lives in a supporting folder,1437,2026-11-27,1,1
+docs/reviews/2026-11-09-efficiency-review.md,supporting,medium,lives in a supporting folder,6605,2026-11-09,2,0
+en/events/2026-uruguay/20260209-koshas-escuela-de-yoga-satyam/index.html,final,high,"entry point, manifest or root config",55192,2026-04-06,1,17
+en/events/2026-uruguay/20260210-living-fully-in-yourself-yoga-carrasco/index.html,final,high,"entry point, manifest or root config",55382,2026-04-06,1,17
+en/events/2026-uruguay/20260211-koshas-and-ai-maca/index.html,final,high,"entry point, manifest or root config",27176,2026-04-06,1,17
+en/events/2026-uruguay/20260218-tantroktam-devi-suktam-la-paloma/index.html,final,high,"entry point, manifest or root config",49406,2026-04-06,1,17
+en/events/2026-uruguay/20260218-tantroktam-devi-suktam-la-paloma/resources.json,final,medium,lives in a product or content folder,2618,2026-04-06,1,7
+en/events/2026-uruguay/20260223-koshas-piriopolis/index.html,final,high,"entry point, manifest or root config",51359,2026-04-06,1,17
+en/events/2026-uruguay/20260223-koshas-piriopolis/resources.json,final,medium,lives in a product or content folder,488,2026-04-06,1,7
+en/events/2026-uruguay/glossary/index.html,final,high,"entry point, manifest or root config",56325,2026-04-06,1,17
+en/events/2026-uruguay/index.html,final,high,"entry point, manifest or root config",35998,2026-04-06,1,17
+en/events/2026-uruguay/search/index.html,final,high,"entry point, manifest or root config",4030,2026-04-06,1,17
+en/events/index.html,final,high,"entry point, manifest or root config",4803,2026-12-14,1,17
+en/retreats/2026-romania/index-nature-retreat.html,final,medium,lives in a product or content folder,153373,2026-04-05,1,1
+en/retreats/2026-romania/index-simple-retreat.html,final,medium,lives in a product or content folder,155014,2026-04-05,1,1
+en/retreats/2026-romania/index.html,final,high,"entry point, manifest or root config",939,2026-04-05,1,17
+en/sadhana/navaratri/2026-oct/readings/index.html,final,high,"entry point, manifest or root config",273474,2026-11-07,3,17
+en/talks/koshas-ttc-300-uruguay/assets/eleventy-extra.css,final,medium,lives in a product or content folder,2730,2026-07-03,1,31
+en/talks/koshas-ttc-300-uruguay/assets/marked.min.js,supporting,low,"exact duplicate of en/talks/yoga-sutras-exploration/assets/marked.min.js, but named by 11 file(s): check before removing",35479,2026-07-03,1,11
+en/talks/koshas-ttc-300-uruguay/assets/shared.css,final,medium,lives in a product or content folder,13619,2026-07-03,1,34
+en/talks/koshas-ttc-300-uruguay/assets/shared.js,final,medium,lives in a product or content folder,28589,2026-11-21,3,73
+en/talks/koshas-ttc-300-uruguay/feedback/content.json,final,medium,lives in a product or content folder,1305,2026-06-30,1,2
+en/talks/koshas-ttc-300-uruguay/feedback/index.html,final,high,"entry point, manifest or root config",289,2026-06-30,7,17
+en/talks/koshas-ttc-300-uruguay/feedback/participant/content.json,supporting,low,"exact duplicate of en/talks/koshas-ttc-300-uruguay/feedback/content.json, but named by 2 file(s): check before removing",1305,2026-06-30,1,2
+en/talks/koshas-ttc-300-uruguay/feedback/participant/index.html,final,high,"entry point, manifest or root config",21177,2026-11-09,2,17
+en/talks/koshas-ttc-300-uruguay/feedback/participant/resources.json,final,medium,lives in a product or content folder,5395,2026-06-30,1,7
+en/talks/koshas-ttc-300-uruguay/feedback/participant/survey.json,final,medium,lives in a product or content folder,8767,2026-06-30,1,5
+en/talks/koshas-ttc-300-uruguay/feedback/participant/vendor/i18n/spanish.min.js,final,medium,lives in a product or content folder,6552,2026-06-30,1,1
+en/talks/koshas-ttc-300-uruguay/feedback/participant/vendor/survey-core.min.css,final,medium,lives in a product or content folder,306462,2026-06-30,1,2
+en/talks/koshas-ttc-300-uruguay/feedback/participant/vendor/survey-js-ui.min.js,final,medium,lives in a product or content folder,297758,2026-06-30,1,2
+en/talks/koshas-ttc-300-uruguay/feedback/participant/vendor/survey.core.min.js,final,medium,lives in a product or content folder,1448418,2026-06-30,1,2
+en/talks/koshas-ttc-300-uruguay/feedback/participant/vendor/themes/borderless-dark.min.js,final,medium,lives in a product or content folder,4702,2026-06-30,1,1
+en/talks/koshas-ttc-300-uruguay/feedback/survey.json,supporting,low,"exact duplicate of en/talks/koshas-ttc-300-uruguay/feedback/participant/survey.json, but named by 5 file(s): check before removing",8767,2026-06-29,2,5
+en/talks/koshas-ttc-300-uruguay/glossary/glossary-en.md,final,medium,lives in a product or content folder,16962,2026-07-13,2,0
+en/talks/koshas-ttc-300-uruguay/glossary/glossary-es.md,final,medium,lives in a product or content folder,18578,2026-07-13,2,0
+en/talks/koshas-ttc-300-uruguay/glossary/glossary-ne.md,final,medium,lives in a product or content folder,38269,2026-07-14,1,0
+en/talks/koshas-ttc-300-uruguay/glossary/index.html,final,high,"entry point, manifest or root config",3530,2026-07-14,3,17
+en/talks/koshas-ttc-300-uruguay/glossary/marked.min.js,supporting,low,"exact duplicate of en/talks/yoga-sutras-exploration/assets/marked.min.js, but named by 11 file(s): check before removing",35479,2026-07-03,1,11
+en/talks/koshas-ttc-300-uruguay/graph/cite.js,final,medium,lives in a product or content folder,4725,2026-07-13,2,27
+en/talks/koshas-ttc-300-uruguay/graph/corpus.json,final,medium,lives in a product or content folder,465450,2026-07-13,3,8
+en/talks/koshas-ttc-300-uruguay/graph/engine/cite-link.js,final,medium,lives in a product or content folder,5233,2026-06-23,1,4
+en/talks/koshas-ttc-300-uruguay/graph/engine/engine.css,final,medium,lives in a product or content folder,3912,2026-06-24,2,5
+en/talks/koshas-ttc-300-uruguay/graph/engine/force-graph.js,final,medium,lives in a product or content folder,21657,2026-06-24,4,5
+en/talks/koshas-ttc-300-uruguay/graph/engine/layer-toggle.js,final,medium,lives in a product or content folder,3846,2026-06-23,2,4
+en/talks/koshas-ttc-300-uruguay/graph/engine/session-filter.js,final,medium,lives in a product or content folder,6293,2026-06-23,1,1
+en/talks/koshas-ttc-300-uruguay/graph/graph-data.js,final,medium,lives in a product or content folder,106279,2026-07-13,5,5
+en/talks/koshas-ttc-300-uruguay/graph/graph.json,final,medium,lives in a product or content folder,106031,2026-07-13,5,6
+en/talks/koshas-ttc-300-uruguay/graph/index.html,final,high,"entry point, manifest or root config",17013,2026-06-24,6,17
+en/talks/koshas-ttc-300-uruguay/graph/koshas-host.js,final,medium,lives in a product or content folder,17451,2026-11-21,7,5
+en/talks/koshas-ttc-300-uruguay/graph/layouts-lab/layouts/concentric.js,final,medium,lives in a product or content folder,6363,2026-06-24,1,5
+en/talks/koshas-ttc-300-uruguay/graph/layouts-lab/layouts/matrix.js,final,medium,lives in a product or content folder,2314,2026-06-24,1,9
+en/talks/koshas-ttc-300-uruguay/index-hub-legacy.html,final,medium,lives in a product or content folder,2124,2026-07-03,1,2
+en/talks/koshas-ttc-300-uruguay/index.html,final,high,"entry point, manifest or root config",4357,2026-07-16,5,17
+en/talks/koshas-ttc-300-uruguay/read/index.html,final,high,"entry point, manifest or root config",7588,2026-07-13,4,17
+en/talks/koshas-ttc-300-uruguay/read/marked.min.js,supporting,low,"exact duplicate of en/talks/yoga-sutras-exploration/assets/marked.min.js, but named by 11 file(s): check before removing",35479,2026-07-01,1,11
+en/talks/koshas-ttc-300-uruguay/read/s1-en.md,final,medium,lives in a product or content folder,33115,2026-07-01,2,0
+en/talks/koshas-ttc-300-uruguay/read/s1-es.md,final,medium,lives in a product or content folder,33540,2026-07-01,1,0
+en/talks/koshas-ttc-300-uruguay/read/s2-en.md,final,medium,lives in a product or content folder,31353,2026-07-01,2,0
+en/talks/koshas-ttc-300-uruguay/read/s2-es.md,final,medium,lives in a product or content folder,31607,2026-07-01,1,0
+en/talks/koshas-ttc-300-uruguay/read/s3-en.md,final,medium,lives in a product or content folder,33595,2026-07-01,2,0
+en/talks/koshas-ttc-300-uruguay/read/s3-es.md,final,medium,lives in a product or content folder,31254,2026-07-01,1,0
+en/talks/koshas-ttc-300-uruguay/read/s4-en.md,final,medium,lives in a product or content folder,31495,2026-07-01,2,0
+en/talks/koshas-ttc-300-uruguay/read/s4-es.md,final,medium,lives in a product or content folder,28800,2026-07-01,1,0
+en/talks/koshas-ttc-300-uruguay/resources/catalog.json,final,medium,lives in a product or content folder,10264,2026-06-30,1,2
+en/talks/koshas-ttc-300-uruguay/resources/infographics/la-resonancia-de-la-conexion.png,final,medium,lives in a product or content folder; large file (6 MB): resource-vault candidate (mooladhara#1085),6263810,2026-06-30,1,7
+en/talks/koshas-ttc-300-uruguay/resources/infographics/los-5-koshas-del-ser.png,final,medium,lives in a product or content folder,4387299,2026-06-30,1,7
+en/talks/koshas-ttc-300-uruguay/resources/infographics/modelo-koshas-metafora-del-automovil.png,final,medium,lives in a product or content folder; large file (5 MB): resource-vault candidate (mooladhara#1085),5598642,2026-06-30,1,6
+en/talks/koshas-ttc-300-uruguay/resources/infographics/sm/la-resonancia-de-la-conexion.jpg,final,medium,lives in a product or content folder,9558,2026-11-21,1,0
+en/talks/koshas-ttc-300-uruguay/resources/infographics/sm/los-5-koshas-del-ser.jpg,final,medium,lives in a product or content folder,9879,2026-11-21,1,0
+en/talks/koshas-ttc-300-uruguay/resources/infographics/sm/modelo-koshas-metafora-del-automovil.jpg,final,medium,lives in a product or content folder,11061,2026-11-21,1,0
+en/talks/koshas-ttc-300-uruguay/resources/podcasts/como-integrar-tus-cinco-koshas-es.srt,final,medium,lives in a product or content folder,1915,2026-06-30,1,0
+en/talks/koshas-ttc-300-uruguay/resources/podcasts/como-integrar-tus-cinco-koshas-es.txt,final,medium,lives in a product or content folder,1937,2026-06-30,1,2
+en/talks/koshas-ttc-300-uruguay/resources/podcasts/como-integrar-tus-cinco-koshas.m4a,final,medium,lives in a product or content folder,3679086,2026-06-30,1,6
+en/talks/koshas-ttc-300-uruguay/resources/podcasts/maneja-tu-energia-con-los-cinco-koshas-es.srt,final,medium,lives in a product or content folder,1701,2026-06-30,1,0
+en/talks/koshas-ttc-300-uruguay/resources/podcasts/maneja-tu-energia-con-los-cinco-koshas-es.txt,final,medium,lives in a product or content folder,1743,2026-06-30,1,2
+en/talks/koshas-ttc-300-uruguay/resources/podcasts/maneja-tu-energia-con-los-cinco-koshas.m4a,final,medium,lives in a product or content folder,3221036,2026-06-30,1,6
+en/talks/koshas-ttc-300-uruguay/resources/podcasts/reprograma-tu-interior-con-los-cinco-koshas-es.srt,final,medium,lives in a product or content folder,6574,2026-06-30,2,0
+en/talks/koshas-ttc-300-uruguay/resources/podcasts/reprograma-tu-interior-con-los-cinco-koshas-es.txt,final,medium,lives in a product or content folder,5901,2026-06-30,2,2
+en/talks/koshas-ttc-300-uruguay/resources/podcasts/reprograma-tu-interior-con-los-cinco-koshas.m4a,final,medium,lives in a product or content folder; large file (11 MB): resource-vault candidate (mooladhara#1085),11131970,2026-06-30,1,6
+en/talks/koshas-ttc-300-uruguay/resources/podcasts/session-3-4-el-sonido-que-organiza-la-materia-es.srt,final,medium,lives in a product or content folder,6320,2026-06-30,2,0
+en/talks/koshas-ttc-300-uruguay/resources/podcasts/session-3-4-el-sonido-que-organiza-la-materia-es.txt,final,medium,lives in a product or content folder,5451,2026-06-30,2,2
+en/talks/koshas-ttc-300-uruguay/resources/podcasts/session-3-4-el-sonido-que-organiza-la-materia.m4a,final,medium,lives in a product or content folder; large file (10 MB): resource-vault candidate (mooladhara#1085),10348094,2026-06-30,1,6
+en/talks/koshas-ttc-300-uruguay/resources/references/brain-that-changes-itself.jpg,final,medium,lives in a product or content folder,14826,2026-07-03,1,1
+en/talks/koshas-ttc-300-uruguay/resources/slides/integrating-the-five-koshas.pdf,final,medium,lives in a product or content folder; large file (8 MB): resource-vault candidate (mooladhara#1085),8420473,2026-06-30,1,6
+en/talks/koshas-ttc-300-uruguay/resources/slides/kosha-cybernetics.pdf,final,medium,lives in a product or content folder; large file (15 MB): resource-vault candidate (mooladhara#1085),15005600,2026-06-30,1,3
+en/talks/koshas-ttc-300-uruguay/resources/slides/resonant-teaching-mastery.pdf,final,medium,lives in a product or content folder; large file (11 MB): resource-vault candidate (mooladhara#1085),11575288,2026-06-30,1,6
+en/talks/koshas-ttc-300-uruguay/resources/slides/resonant-yoga-craft.pdf,final,medium,lives in a product or content folder; large file (11 MB): resource-vault candidate (mooladhara#1085),11059193,2026-06-30,1,3
+en/talks/koshas-ttc-300-uruguay/resources/slides/the-human-operating-system.pdf,final,medium,lives in a product or content folder; large file (10 MB): resource-vault candidate (mooladhara#1085),10660123,2026-06-30,1,3
+en/talks/koshas-ttc-300-uruguay/resources/slides/the-physics-of-connection.pdf,final,medium,lives in a product or content folder; large file (13 MB): resource-vault candidate (mooladhara#1085),13380509,2026-06-30,1,6
+en/talks/koshas-ttc-300-uruguay/resources/slides/thumbs/integrating-the-five-koshas.png,final,medium,lives in a product or content folder,411729,2026-07-03,1,1
+en/talks/koshas-ttc-300-uruguay/resources/slides/thumbs/kosha-cybernetics.png,final,medium,lives in a product or content folder,500998,2026-07-03,1,1
+en/talks/koshas-ttc-300-uruguay/resources/slides/thumbs/resonant-teaching-mastery.png,final,medium,lives in a product or content folder,451341,2026-07-03,1,1
+en/talks/koshas-ttc-300-uruguay/resources/slides/thumbs/resonant-yoga-craft.png,final,medium,lives in a product or content folder,546313,2026-07-03,1,1
+en/talks/koshas-ttc-300-uruguay/resources/slides/thumbs/sm/integrating-the-five-koshas.jpg,final,medium,lives in a product or content folder,8137,2026-11-21,1,0
+en/talks/koshas-ttc-300-uruguay/resources/slides/thumbs/sm/kosha-cybernetics.jpg,final,medium,lives in a product or content folder,7904,2026-11-21,1,0
+en/talks/koshas-ttc-300-uruguay/resources/slides/thumbs/sm/resonant-teaching-mastery.jpg,final,medium,lives in a product or content folder,5380,2026-11-21,1,0
+en/talks/koshas-ttc-300-uruguay/resources/slides/thumbs/sm/resonant-yoga-craft.jpg,final,medium,lives in a product or content folder,5394,2026-11-21,1,0
+en/talks/koshas-ttc-300-uruguay/resources/slides/thumbs/sm/the-human-operating-system.jpg,final,medium,lives in a product or content folder,7574,2026-11-21,1,0
+en/talks/koshas-ttc-300-uruguay/resources/slides/thumbs/sm/the-physics-of-connection.jpg,final,medium,lives in a product or content folder,8381,2026-11-21,1,0
+en/talks/koshas-ttc-300-uruguay/resources/slides/thumbs/sm/tuning-the-teacher-s-craft.jpg,final,medium,lives in a product or content folder,5855,2026-11-21,1,0
+en/talks/koshas-ttc-300-uruguay/resources/slides/thumbs/the-human-operating-system.png,final,medium,lives in a product or content folder,446768,2026-07-03,1,1
+en/talks/koshas-ttc-300-uruguay/resources/slides/thumbs/the-physics-of-connection.png,final,medium,lives in a product or content folder,568102,2026-07-03,1,1
+en/talks/koshas-ttc-300-uruguay/resources/slides/thumbs/tuning-the-teacher-s-craft.png,final,medium,lives in a product or content folder,370017,2026-07-03,1,1
+en/talks/koshas-ttc-300-uruguay/resources/slides/tuning-the-teacher-s-craft.pdf,final,medium,lives in a product or content folder; large file (13 MB): resource-vault candidate (mooladhara#1085),13581247,2026-06-30,1,3
+en/talks/koshas-ttc-300-uruguay/s1/index.html,final,high,"entry point, manifest or root config",6740,2026-07-14,4,17
+en/talks/koshas-ttc-300-uruguay/s1/marked.min.js,supporting,low,"exact duplicate of en/talks/yoga-sutras-exploration/assets/marked.min.js, but named by 11 file(s): check before removing",35479,2026-07-03,1,11
+en/talks/koshas-ttc-300-uruguay/s1/resources.json,final,medium,lives in a product or content folder,895,2026-07-03,1,7
+en/talks/koshas-ttc-300-uruguay/s1/transcript-en.md,final,medium,lives in a product or content folder,33840,2026-07-13,2,13
+en/talks/koshas-ttc-300-uruguay/s1/transcript-es.md,final,medium,lives in a product or content folder,37305,2026-07-13,2,0
+en/talks/koshas-ttc-300-uruguay/s1/transcript-ne.md,final,medium,lives in a product or content folder,85446,2026-07-14,1,0
+en/talks/koshas-ttc-300-uruguay/s2/index.html,final,high,"entry point, manifest or root config",6704,2026-07-14,4,17
+en/talks/koshas-ttc-300-uruguay/s2/marked.min.js,supporting,low,"exact duplicate of en/talks/yoga-sutras-exploration/assets/marked.min.js, but named by 11 file(s): check before removing",35479,2026-07-03,1,11
+en/talks/koshas-ttc-300-uruguay/s2/resources.json,final,medium,lives in a product or content folder,1091,2026-07-03,1,7
+en/talks/koshas-ttc-300-uruguay/s2/transcript-en.md,final,medium,lives in a product or content folder,32590,2026-07-13,2,13
+en/talks/koshas-ttc-300-uruguay/s2/transcript-es.md,final,medium,lives in a product or content folder,35610,2026-07-13,2,0
+en/talks/koshas-ttc-300-uruguay/s2/transcript-ne.md,final,medium,lives in a product or content folder,80639,2026-07-14,1,0
+en/talks/koshas-ttc-300-uruguay/s3/index.html,final,high,"entry point, manifest or root config",6754,2026-07-14,4,17
+en/talks/koshas-ttc-300-uruguay/s3/marked.min.js,supporting,low,"exact duplicate of en/talks/yoga-sutras-exploration/assets/marked.min.js, but named by 11 file(s): check before removing",35479,2026-07-03,1,11
+en/talks/koshas-ttc-300-uruguay/s3/resources.json,final,medium,lives in a product or content folder,1538,2026-07-03,1,7
+en/talks/koshas-ttc-300-uruguay/s3/transcript-en.md,final,medium,lives in a product or content folder,33614,2026-07-13,2,13
+en/talks/koshas-ttc-300-uruguay/s3/transcript-es.md,final,medium,lives in a product or content folder,37191,2026-07-13,2,0
+en/talks/koshas-ttc-300-uruguay/s3/transcript-ne.md,final,medium,lives in a product or content folder,84878,2026-07-16,2,0
+en/talks/koshas-ttc-300-uruguay/s4/index.html,final,high,"entry point, manifest or root config",6829,2026-07-14,4,17
+en/talks/koshas-ttc-300-uruguay/s4/marked.min.js,supporting,low,"exact duplicate of en/talks/yoga-sutras-exploration/assets/marked.min.js, but named by 11 file(s): check before removing",35479,2026-07-03,1,11
+en/talks/koshas-ttc-300-uruguay/s4/resources.json,final,medium,lives in a product or content folder,1445,2026-07-03,1,7
+en/talks/koshas-ttc-300-uruguay/s4/transcript-en.md,final,medium,lives in a product or content folder,30020,2026-07-13,2,13
+en/talks/koshas-ttc-300-uruguay/s4/transcript-es.md,final,medium,lives in a product or content folder,33445,2026-07-13,2,0
+en/talks/koshas-ttc-300-uruguay/s4/transcript-ne.md,final,medium,lives in a product or content folder,77190,2026-07-16,2,0
+en/talks/koshas-ttc-300-uruguay/search/assets/cite.js,supporting,low,"exact duplicate of en/talks/koshas-ttc-300-uruguay/graph/cite.js, but named by 27 file(s): check before removing",4725,2026-07-13,2,27
+en/talks/koshas-ttc-300-uruguay/search/assets/corpus.json,supporting,low,"exact duplicate of en/talks/koshas-ttc-300-uruguay/graph/corpus.json, but named by 8 file(s): check before removing",465450,2026-07-13,2,8
+en/talks/koshas-ttc-300-uruguay/search/assets/minisearch.min.js,final,medium,lives in a product or content folder,19315,2026-06-23,1,5
+en/talks/koshas-ttc-300-uruguay/search/engine/cite-resolver.js,final,medium,lives in a product or content folder,6901,2026-07-13,2,9
+en/talks/koshas-ttc-300-uruguay/search/engine/corpus-search.js,final,medium,lives in a product or content folder,13364,2026-07-13,2,3
+en/talks/koshas-ttc-300-uruguay/search/engine/engine.css,final,medium,lives in a product or content folder,9482,2026-06-23,1,5
+en/talks/koshas-ttc-300-uruguay/search/engine/note-render.js,final,medium,lives in a product or content folder,4893,2026-06-23,1,1
+en/talks/koshas-ttc-300-uruguay/search/index.html,final,high,"entry point, manifest or root config",3760,2026-07-13,2,17
+en/talks/koshas-ttc-300-uruguay/search/koshas-corpus-host.js,final,medium,lives in a product or content folder,1605,2026-06-23,1,2
+en/talks/koshas-ttc-300-uruguay/search/koshas-corpus.css,final,medium,lives in a product or content folder,1480,2026-06-23,1,3
+en/talks/koshas-ttc-300-uruguay/search/note-demo.html,final,medium,lives in a product or content folder,2280,2026-07-13,2,4
+en/talks/koshas-ttc-300-uruguay/sessions/session-1/data/notes.en.js,final,medium,lives in a product or content folder,35824,2026-07-13,2,6
+en/talks/koshas-ttc-300-uruguay/sessions/session-1/data/notes.es.js,final,medium,lives in a product or content folder,39139,2026-07-13,2,4
+en/talks/koshas-ttc-300-uruguay/sessions/session-1/data/notes.ne.js,final,medium,lives in a product or content folder,41858,2026-07-13,4,4
+en/talks/koshas-ttc-300-uruguay/sessions/session-1/data/notes.pt.js,final,medium,lives in a product or content folder,43594,2026-07-13,3,1
+en/talks/koshas-ttc-300-uruguay/sessions/session-1/index.html,final,high,"entry point, manifest or root config",2708,2026-06-23,2,16
+en/talks/koshas-ttc-300-uruguay/sessions/session-2/data/notes.en.js,final,medium,lives in a product or content folder,42651,2026-07-13,2,6
+en/talks/koshas-ttc-300-uruguay/sessions/session-2/data/notes.es.js,final,medium,lives in a product or content folder,46272,2026-07-13,2,4
+en/talks/koshas-ttc-300-uruguay/sessions/session-2/data/notes.ne.js,final,medium,lives in a product or content folder,92663,2026-07-13,2,4
+en/talks/koshas-ttc-300-uruguay/sessions/session-2/index.html,final,high,"entry point, manifest or root config",2520,2026-06-23,3,16
+en/talks/koshas-ttc-300-uruguay/sessions/session-3/data/notes.en.js,final,medium,lives in a product or content folder,40979,2026-07-13,2,6
+en/talks/koshas-ttc-300-uruguay/sessions/session-3/data/notes.es.js,final,medium,lives in a product or content folder,44068,2026-07-13,2,4
+en/talks/koshas-ttc-300-uruguay/sessions/session-3/data/notes.ne.js,final,medium,lives in a product or content folder,83000,2026-07-13,2,4
+en/talks/koshas-ttc-300-uruguay/sessions/session-3/index.html,final,high,"entry point, manifest or root config",2721,2026-06-23,3,16
+en/talks/koshas-ttc-300-uruguay/sessions/session-4/data/notes.en.js,final,medium,lives in a product or content folder,43692,2026-07-13,2,6
+en/talks/koshas-ttc-300-uruguay/sessions/session-4/data/notes.es.js,final,medium,lives in a product or content folder,46540,2026-07-13,2,4
+en/talks/koshas-ttc-300-uruguay/sessions/session-4/data/notes.ne.js,final,medium,lives in a product or content folder,85295,2026-07-13,2,4
+en/talks/koshas-ttc-300-uruguay/sessions/session-4/index.html,final,high,"entry point, manifest or root config",2735,2026-06-23,3,16
+en/talks/koshas-ttc-300-uruguay/shared/footer.js,final,medium,lives in a product or content folder,2902,2026-06-20,1,74
+en/talks/koshas-ttc-300-uruguay/shared/home.js,final,medium,lives in a product or content folder,7384,2026-07-13,10,29
+en/talks/koshas-ttc-300-uruguay/shared/i18n.js,final,medium,lives in a product or content folder,8773,2026-06-21,2,9
+en/talks/koshas-ttc-300-uruguay/shared/locale.js,final,medium,lives in a product or content folder,1746,2026-06-23,1,21
+en/talks/koshas-ttc-300-uruguay/shared/placeholder.js,final,medium,lives in a product or content folder,3465,2026-06-20,1,20
+en/talks/koshas-ttc-300-uruguay/shared/series.js,final,medium,lives in a product or content folder,8132,2026-07-13,5,40
+en/talks/koshas-ttc-300-uruguay/shared/session.js,final,medium,lives in a product or content folder,16133,2026-07-13,7,80
+en/talks/koshas-ttc-300-uruguay/shared/styles.css,final,medium,lives in a product or content folder,27008,2026-06-23,2,6
+en/talks/koshas-ttc-300-uruguay/synthesis-en.md,final,medium,lives in a product or content folder,17953,2026-07-03,1,0
+en/talks/koshas-ttc-300-uruguay/synthesis-es.md,final,medium,lives in a product or content folder,19396,2026-07-03,1,0
+en/talks/koshas-ttc-300-uruguay/synthesis-ne.md,final,medium,lives in a product or content folder,41782,2026-07-16,1,0
+en/talks/koshas-ttc-300-uruguay/transcript/assets/index.json,final,medium,lives in a product or content folder,311466,2026-07-13,2,3
+en/talks/koshas-ttc-300-uruguay/transcript/assets/koshas-host.js,final,medium,lives in a product or content folder,4750,2026-07-13,2,5
+en/talks/koshas-ttc-300-uruguay/transcript/assets/minisearch.min.js,supporting,low,"exact duplicate of en/talks/koshas-ttc-300-uruguay/search/assets/minisearch.min.js, but named by 5 file(s): check before removing",19315,2026-06-23,1,5
+en/talks/koshas-ttc-300-uruguay/transcript/engine/portal-engine.css,final,medium,lives in a product or content folder,6560,2026-06-23,1,2
+en/talks/koshas-ttc-300-uruguay/transcript/engine/portal-engine.js,final,medium,lives in a product or content folder,12118,2026-07-13,2,3
+en/talks/koshas-ttc-300-uruguay/transcript/engine/resolver.js,final,medium,lives in a product or content folder,5749,2026-06-23,1,14
+en/talks/koshas-ttc-300-uruguay/transcript/index.html,final,high,"entry point, manifest or root config",10710,2026-07-13,2,17
+en/talks/yoga-sutras-exploration/assets/audio-links.js,final,medium,lives in a product or content folder,4917,2026-09-16,2,2
+en/talks/yoga-sutras-exploration/assets/marked.min.js,final,medium,lives in a product or content folder,35479,2026-09-16,1,11
+en/talks/yoga-sutras-exploration/assets/transcript.css,final,medium,lives in a product or content folder,6979,2026-09-16,5,3
+en/talks/yoga-sutras-exploration/ch02-v42-santosha/index.html,final,high,"entry point, manifest or root config",14087,2026-09-16,15,17
+en/talks/yoga-sutras-exploration/ch02-v42-santosha/resources.json,final,medium,lives in a product or content folder,2076,2026-09-16,5,7
+en/talks/yoga-sutras-exploration/ch02-v42-santosha/resources/santosha-ii42-es-dalia.mp3,final,medium,lives in a product or content folder,418320,2026-09-16,1,3
+en/talks/yoga-sutras-exploration/ch02-v42-santosha/share-card.jpg,final,medium,lives in a product or content folder,80753,2026-09-16,1,1
+en/talks/yoga-sutras-exploration/ch02-v42-santosha/transcript-en.md,final,medium,lives in a product or content folder,18721,2026-09-16,2,13
+en/talks/yoga-sutras-exploration/ch02-v42-santosha/transcript-es.md,final,medium,lives in a product or content folder,21162,2026-09-16,2,0
+en/talks/yoga-sutras-exploration/ch02-v43-tapas/index.html,final,high,"entry point, manifest or root config",14027,2026-10-28,1,17
+en/talks/yoga-sutras-exploration/ch02-v43-tapas/resources.json,final,medium,lives in a product or content folder,2355,2026-10-28,1,7
+en/talks/yoga-sutras-exploration/ch02-v43-tapas/resources/quotes-collection.html,final,medium,lives in a product or content folder,159140,2026-10-30,2,3
+en/talks/yoga-sutras-exploration/ch02-v43-tapas/resources/sutra-ii43-chanted.mp3,final,medium,lives in a product or content folder,83728,2026-10-28,1,1
+en/talks/yoga-sutras-exploration/ch02-v43-tapas/resources/tapas-notebooklm-es.mp3,final,medium,lives in a product or content folder,1240222,2026-10-28,1,1
+en/talks/yoga-sutras-exploration/ch02-v43-tapas/transcript-en.md,final,medium,lives in a product or content folder,23868,2026-10-28,1,13
+en/talks/yoga-sutras-exploration/ch02-v43-tapas/transcript-es.md,final,medium,lives in a product or content folder,27655,2026-10-28,1,0
+en/talks/yoga-sutras-exploration/index.html,final,high,"entry point, manifest or root config",5893,2026-10-28,9,17
+es/events/2026-uruguay/20260209-koshas-escuela-de-yoga-satyam/index.html,final,high,"entry point, manifest or root config",58967,2026-04-06,1,17
+es/events/2026-uruguay/20260210-living-fully-in-yourself-yoga-carrasco/index.html,final,high,"entry point, manifest or root config",59360,2026-04-06,1,17
+es/events/2026-uruguay/20260211-koshas-and-ai-maca/index.html,final,high,"entry point, manifest or root config",28736,2026-04-06,1,17
+es/events/2026-uruguay/20260218-tantroktam-devi-suktam-la-paloma/index.html,final,high,"entry point, manifest or root config",51907,2026-04-06,1,17
+es/events/2026-uruguay/20260218-tantroktam-devi-suktam-la-paloma/resources.json,supporting,low,"exact duplicate of en/events/2026-uruguay/20260218-tantroktam-devi-suktam-la-paloma/resources.json, but named by 7 file(s): check before removing",2618,2026-04-06,1,7
+es/events/2026-uruguay/20260223-koshas-piriopolis/index.html,final,high,"entry point, manifest or root config",56074,2026-04-06,1,17
+es/events/2026-uruguay/20260223-koshas-piriopolis/resources.json,supporting,low,"exact duplicate of en/events/2026-uruguay/20260223-koshas-piriopolis/resources.json, but named by 7 file(s): check before removing",488,2026-04-06,1,7
+es/events/2026-uruguay/glossary/index.html,final,high,"entry point, manifest or root config",57775,2026-04-06,1,17
+es/events/2026-uruguay/index.html,final,high,"entry point, manifest or root config",38190,2026-04-06,1,17
+es/events/2026-uruguay/search/index.html,final,high,"entry point, manifest or root config",4086,2026-04-06,1,17
+events/2026-uruguay/20260209-koshas-escuela-de-yoga-satyam/index.html,final,high,"entry point, manifest or root config",804,2026-04-06,1,17
+events/2026-uruguay/20260210-living-fully-in-yourself-yoga-carrasco/index.html,final,high,"entry point, manifest or root config",831,2026-04-06,1,17
+events/2026-uruguay/20260211-koshas-and-ai-maca/index.html,final,high,"entry point, manifest or root config",771,2026-04-06,1,17
+events/2026-uruguay/20260218-tantroktam-devi-suktam-la-paloma/index.html,final,high,"entry point, manifest or root config",813,2026-04-06,1,17
+events/2026-uruguay/20260223-koshas-piriopolis/index.html,final,high,"entry point, manifest or root config",768,2026-04-06,1,17
+events/2026-uruguay/en/20260209-koshas-escuela-de-yoga-satyam/index.html,final,high,"entry point, manifest or root config",534,2026-04-06,1,17
+events/2026-uruguay/en/20260210-living-fully-in-yourself-yoga-carrasco/index.html,final,high,"entry point, manifest or root config",570,2026-04-06,1,17
+events/2026-uruguay/en/20260211-koshas-and-ai-maca/index.html,final,high,"entry point, manifest or root config",490,2026-04-06,1,17
+events/2026-uruguay/en/20260218-tantroktam-devi-suktam-la-paloma/index.html,final,high,"entry point, manifest or root config",546,2026-04-06,1,17
+events/2026-uruguay/en/20260223-koshas-piriopolis/index.html,final,high,"entry point, manifest or root config",486,2026-04-06,1,17
+events/2026-uruguay/en/glossary/index.html,final,high,"entry point, manifest or root config",414,2026-04-06,1,17
+events/2026-uruguay/en/index.html,final,high,"entry point, manifest or root config",378,2026-04-06,1,17
+events/2026-uruguay/en/search/index.html,final,high,"entry point, manifest or root config",406,2026-04-06,1,17
+events/2026-uruguay/es/20260209-koshas-escuela-de-yoga-satyam/index.html,final,high,"entry point, manifest or root config",534,2026-04-06,1,17
+events/2026-uruguay/es/20260210-living-fully-in-yourself-yoga-carrasco/index.html,final,high,"entry point, manifest or root config",570,2026-04-06,1,17
+events/2026-uruguay/es/20260211-koshas-and-ai-maca/index.html,final,high,"entry point, manifest or root config",490,2026-04-06,1,17
+events/2026-uruguay/es/20260218-tantroktam-devi-suktam-la-paloma/index.html,final,high,"entry point, manifest or root config",546,2026-04-06,1,17
+events/2026-uruguay/es/20260223-koshas-piriopolis/index.html,final,high,"entry point, manifest or root config",486,2026-04-06,1,17
+events/2026-uruguay/es/glossary/index.html,final,high,"entry point, manifest or root config",414,2026-04-06,1,17
+events/2026-uruguay/es/index.html,final,high,"entry point, manifest or root config",378,2026-04-06,1,17
+events/2026-uruguay/es/search/index.html,final,high,"entry point, manifest or root config",406,2026-04-06,1,17
+events/2026-uruguay/glossary.html,supporting,low,"exact duplicate of events/2026-uruguay/glossary/index.html, but named by 6 file(s): check before removing",714,2026-04-06,1,6
+events/2026-uruguay/glossary/index.html,final,high,"entry point, manifest or root config",714,2026-04-06,1,17
+events/2026-uruguay/index.html,final,high,"entry point, manifest or root config",875,2026-04-06,1,17
+events/2026-uruguay/ne/20260209-koshas-escuela-de-yoga-satyam/index.html,final,high,"entry point, manifest or root config",534,2026-04-06,1,17
+events/2026-uruguay/ne/20260210-living-fully-in-yourself-yoga-carrasco/index.html,final,high,"entry point, manifest or root config",570,2026-04-06,1,17
+events/2026-uruguay/ne/20260211-koshas-and-ai-maca/index.html,final,high,"entry point, manifest or root config",490,2026-04-06,1,17
+events/2026-uruguay/ne/20260218-tantroktam-devi-suktam-la-paloma/index.html,final,high,"entry point, manifest or root config",546,2026-04-06,1,17
+events/2026-uruguay/ne/20260223-koshas-piriopolis/index.html,final,high,"entry point, manifest or root config",486,2026-04-06,1,17
+events/2026-uruguay/ne/glossary/index.html,final,high,"entry point, manifest or root config",414,2026-04-06,1,17
+events/2026-uruguay/ne/index.html,final,high,"entry point, manifest or root config",378,2026-04-06,1,17
+events/2026-uruguay/ne/search/index.html,final,high,"entry point, manifest or root config",406,2026-04-06,1,17
+events/2026-uruguay/search/index.html,final,high,"entry point, manifest or root config",587,2026-04-06,1,17
+events/index.html,final,high,"entry point, manifest or root config",611,2026-12-14,1,17
+events/llms.txt,final,medium,lives in a product or content folder,3397,2026-04-06,1,27
+events/online-sadhana/current/index.html,final,high,"entry point, manifest or root config",20110,2026-12-15,11,17
+events/online-sadhana/index.html,final,high,"entry point, manifest or root config",7181,2026-12-14,5,17
+events/online-sadhana/preview-2026-dec.jpg,final,medium,lives in a product or content folder,60858,2026-12-14,1,1
+events/online-sadhana/preview.jpg,final,medium,lives in a product or content folder,49914,2026-12-14,1,3
+events/sitemap.xml,final,medium,lives in a product or content folder,4649,2026-04-06,1,34
+favicon.ico,final,medium,named by 27 other file(s),9123,2026-11-27,1,27
+icon-192.png,supporting,low,content nothing names; could be a finished deliverable or a leftover (guess),30181,2026-11-27,1,0
+icon-512.png,supporting,low,content nothing names; could be a finished deliverable or a leftover (guess),85687,2026-11-27,1,0
+icon.svg,final,medium,named by 3 other file(s),10407,2026-11-27,1,3
+index.html,final,high,"entry point, manifest or root config",2181,2026-12-14,7,17
+llms.txt,final,medium,named by 26 other file(s),759,2026-11-27,1,26
+ne/events/2026-uruguay/20260209-koshas-escuela-de-yoga-satyam/index.html,final,high,"entry point, manifest or root config",49841,2026-04-06,1,17
+ne/events/2026-uruguay/20260210-living-fully-in-yourself-yoga-carrasco/index.html,final,high,"entry point, manifest or root config",51392,2026-04-06,1,17
+ne/events/2026-uruguay/20260211-koshas-and-ai-maca/index.html,final,high,"entry point, manifest or root config",54079,2026-04-06,1,17
+ne/events/2026-uruguay/20260218-tantroktam-devi-suktam-la-paloma/index.html,final,high,"entry point, manifest or root config",106110,2026-04-06,1,17
+ne/events/2026-uruguay/20260218-tantroktam-devi-suktam-la-paloma/resources.json,supporting,low,"exact duplicate of en/events/2026-uruguay/20260218-tantroktam-devi-suktam-la-paloma/resources.json, but named by 7 file(s): check before removing",2618,2026-04-06,1,7
+ne/events/2026-uruguay/20260223-koshas-piriopolis/index.html,final,high,"entry point, manifest or root config",110137,2026-04-06,1,17
+ne/events/2026-uruguay/20260223-koshas-piriopolis/resources.json,supporting,low,"exact duplicate of en/events/2026-uruguay/20260223-koshas-piriopolis/resources.json, but named by 7 file(s): check before removing",488,2026-04-06,1,7
+ne/events/2026-uruguay/glossary/index.html,final,high,"entry point, manifest or root config",82613,2026-04-06,1,17
+ne/events/2026-uruguay/index.html,final,high,"entry point, manifest or root config",49709,2026-04-06,1,17
+ne/events/2026-uruguay/search/index.html,final,high,"entry point, manifest or root config",4709,2026-04-06,1,17
+retreats/2026-romania/index.html,final,high,"entry point, manifest or root config",718,2026-04-05,1,17
+robots.txt,final,medium,named by 2 other file(s),168,2026-03-22,1,2
+sadhana/llms.txt,final,medium,named by 27 other file(s),505,2026-11-06,1,27
+sadhana/navaratri/2026-oct/readings/index.html,final,high,"entry point, manifest or root config",488,2026-11-06,1,17
+sadhana/sitemap.xml,final,medium,named by 34 other file(s),278,2026-11-07,2,34
+site.webmanifest,final,medium,named by 2 other file(s),322,2026-11-27,1,2
+sitemap.xml,final,medium,named by 33 other file(s),377,2026-11-27,4,33
+talks/koshas-ttc-300-uruguay/index.html,final,high,"entry point, manifest or root config",1315,2026-06-20,1,17
+talks/llms.txt,final,medium,lives in a product or content folder,5356,2026-11-09,1,27
+talks/sitemap.xml,final,medium,lives in a product or content folder,3071,2026-11-09,1,34
