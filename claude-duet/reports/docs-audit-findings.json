@@ -1,0 +1,174 @@
+{
+ "repo": "yogicapproach__yogicapproach.github.io",
+ "tracked_files": 360,
+ "opdocs": [
+  {
+   "file": "CLAUDE.md",
+   "lines": 24,
+   "last_commit": "2026-11-21"
+  },
+  {
+   "file": "README.md",
+   "lines": 92,
+   "last_commit": "2026-11-21"
+  },
+  {
+   "file": "assets/shell/v1/fonts/README.md",
+   "lines": 22,
+   "last_commit": "2026-11-27"
+  },
+  {
+   "file": "docs/reviews/2026-11-09-efficiency-review.md",
+   "lines": 49,
+   "last_commit": "2026-11-09"
+  }
+ ],
+ "opdoc_count": 4,
+ "code_files": 182,
+ "env_in_code": 0,
+ "has_config": true,
+ "tests": 0,
+ "test_timing": false,
+ "last_commit": "2026-12-15",
+ "default_branch": "main",
+ "hardcoded_total": 0,
+ "findings": [
+  {
+   "kind": "moved-path",
+   "severity": "medium",
+   "file": "docs/reviews/2026-11-09-efficiency-review.md",
+   "line": 8,
+   "text": "graph/engine/force-graph.js",
+   "evidence": "path not found; a file with that name is at en/talks/koshas-ttc-300-uruguay/graph/engine/force-graph.js",
+   "guess": false
+  },
+  {
+   "kind": "moved-path",
+   "severity": "medium",
+   "file": "docs/reviews/2026-11-09-efficiency-review.md",
+   "line": 14,
+   "text": "sN/resources.json",
+   "evidence": "path not found; a file with that name is at en/events/2026-uruguay/20260218-tantroktam-devi-suktam-la-paloma/resources.json",
+   "guess": false
+  },
+  {
+   "kind": "moved-path",
+   "severity": "medium",
+   "file": "docs/reviews/2026-11-09-efficiency-review.md",
+   "line": 24,
+   "text": "feedback/index.html",
+   "evidence": "path not found; a file with that name is at en/events/2026-uruguay/20260209-koshas-escuela-de-yoga-satyam/index.html",
+   "guess": false
+  },
+  {
+   "kind": "moved-path",
+   "severity": "medium",
+   "file": "docs/reviews/2026-11-09-efficiency-review.md",
+   "line": 24,
+   "text": "feedback/survey.json",
+   "evidence": "path not found; a file with that name is at en/talks/koshas-ttc-300-uruguay/feedback/participant/survey.json",
+   "guess": false
+  },
+  {
+   "kind": "moved-path",
+   "severity": "medium",
+   "file": "docs/reviews/2026-11-09-efficiency-review.md",
+   "line": 24,
+   "text": "feedback/content.json",
+   "evidence": "path not found; a file with that name is at en/talks/koshas-ttc-300-uruguay/feedback/content.json",
+   "guess": false
+  },
+  {
+   "kind": "moved-path",
+   "severity": "medium",
+   "file": "docs/reviews/2026-11-09-efficiency-review.md",
+   "line": 24,
+   "text": "search/assets/corpus.json",
+   "evidence": "path not found; a file with that name is at en/talks/koshas-ttc-300-uruguay/graph/corpus.json",
+   "guess": false
+  },
+  {
+   "kind": "moved-path",
+   "severity": "medium",
+   "file": "docs/reviews/2026-11-09-efficiency-review.md",
+   "line": 24,
+   "text": "graph/corpus.json",
+   "evidence": "path not found; a file with that name is at en/talks/koshas-ttc-300-uruguay/graph/corpus.json",
+   "guess": false
+  },
+  {
+   "kind": "moved-path",
+   "severity": "medium",
+   "file": "docs/reviews/2026-11-09-efficiency-review.md",
+   "line": 39,
+   "text": "resources/catalog.json",
+   "evidence": "path not found; a file with that name is at en/talks/koshas-ttc-300-uruguay/resources/catalog.json",
+   "guess": false
+  },
+  {
+   "kind": "broken-path",
+   "severity": "medium",
+   "file": "CLAUDE.md",
+   "line": 22,
+   "text": ".claude/worktrees/",
+   "evidence": "no file or folder with that path in the tracked tree at HEAD (and not a gitignored local file)",
+   "guess": false
+  },
+  {
+   "kind": "broken-path",
+   "severity": "medium",
+   "file": "README.md",
+   "line": 46,
+   "text": ".claude/worktrees/",
+   "evidence": "no file or folder with that path in the tracked tree at HEAD (and not a gitignored local file)",
+   "guess": false
+  },
+  {
+   "kind": "broken-path",
+   "severity": "medium",
+   "file": "README.md",
+   "line": 61,
+   "text": "feedback/participant/",
+   "evidence": "no file or folder with that path in the tracked tree at HEAD (and not a gitignored local file)",
+   "guess": false
+  },
+  {
+   "kind": "broken-path",
+   "severity": "medium",
+   "file": "assets/shell/v1/fonts/README.md",
+   "line": 8,
+   "text": "fonts/ttf/Spectral-Regular.ttf",
+   "evidence": "no file or folder with that path in the tracked tree at HEAD (and not a gitignored local file)",
+   "guess": false
+  },
+  {
+   "kind": "broken-path",
+   "severity": "medium",
+   "file": "assets/shell/v1/fonts/README.md",
+   "line": 9,
+   "text": "site/fonts/",
+   "evidence": "no file or folder with that path in the tracked tree at HEAD (and not a gitignored local file)",
+   "guess": false
+  },
+  {
+   "kind": "broken-path",
+   "severity": "medium",
+   "file": "docs/reviews/2026-11-09-efficiency-review.md",
+   "line": 24,
+   "text": "feedback/vendor/",
+   "evidence": "no file or folder with that path in the tracked tree at HEAD (and not a gitignored local file)",
+   "guess": false
+  },
+  {
+   "kind": "broken-path",
+   "severity": "medium",
+   "file": "docs/reviews/2026-11-09-efficiency-review.md",
+   "line": 38,
+   "text": "koshas-ttc-300-uruguay/assets/",
+   "evidence": "no file or folder with that path in the tracked tree at HEAD (and not a gitignored local file)",
+   "guess": false
+  }
+ ],
+ "ignored_local_refs": 0,
+ "seconds": 0.1
+}
