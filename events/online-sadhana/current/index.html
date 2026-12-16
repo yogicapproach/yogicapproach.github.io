@@ -108,6 +108,12 @@ footer .small{margin-top:1.8rem;font-size:1rem;color:#B9C3E4}
 }
 @media (max-width:380px){.bar a{padding:.45rem .45rem;font-size:.88rem}}
 .status{margin:.35rem 0 0;font-weight:600;color:var(--flame)}
+.bar a>span{display:flex;flex-direction:column;line-height:1.15}
+.phase{display:block;font-size:.68rem;font-weight:500;letter-spacing:.03em;opacity:.8}
+.bar a.live .phase{color:var(--flame);opacity:1;font-weight:700}
+.bar a[aria-current].live .phase{color:var(--flame)}
+.bar a.done{opacity:.62}
+.bar a.done svg{filter:grayscale(.6)}
 .status:empty{display:none}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
@@ -117,7 +123,7 @@ footer .small{margin-top:1.8rem;font-size:1rem;color:#B9C3E4}
 <nav class="bar" aria-label="Programs">
   <a href="#satchandi"><i data-moon=".14"></i><span>Satchandi<span class="more"> Mahayajna</span></span></a>
   <a href="#ganesha"><i data-moon=".5"></i><span>Ganesha<span class="more"> Aradhana</span></span></a>
-  <a href="#purnima"><i data-moon="1"></i>Yoga Purnima</a>
+  <a href="#purnima"><i data-moon="1"></i><span>Yoga Purnima</span></a>
   <a class="join" href="https://yalk.cc/pathi-project-wag">Join</a>
 </nav>
 
@@ -307,17 +313,18 @@ function current(){
   secs.forEach(sec=>{const st=sec.querySelector('.status'); const [a,b]=st.dataset.prog.split('-').map(Number);
     const state=td<a?1:td<=b?0:2; rank.push([state,a,sec]);
     st.textContent=state===0?(td===a?'Starting today. Going on now.':'Going on now.'):state===1?('Begins '+fmt(a)+'.'):'Completed. The recordings are below.';
-    const tab=document.querySelector(`.bar a[href="#${sec.id}"]`); if(tab){if(state===0) tab.setAttribute('aria-current','true'); else tab.removeAttribute('aria-current')}});
-  const nav=$('.bar'), join=nav.querySelector('.join');  // tabs follow the same order, so the scroll marker below stays right
-  rank.sort((x,y)=>x[0]-y[0]||x[1]-y[1]).forEach(([,,sec])=>{main.appendChild(sec); const t=nav.querySelector(`a[href="#${sec.id}"]`); if(t) nav.insertBefore(t,join)});
+    const tab=document.querySelector(`.bar a[href="#${sec.id}"]`); if(tab){const lab=tab.querySelector('span'); let ph=lab.querySelector('.phase');
+      if(!ph){ph=document.createElement('small');ph.className='phase';lab.appendChild(ph)} ph.textContent=['Now','Soon','Completed'][state];
+      tab.classList.toggle('done',state===2); tab.classList.toggle('live',state===0)}});
+  rank.sort((x,y)=>x[0]-y[0]||x[1]-y[1]).forEach(([,,sec])=>main.appendChild(sec));  // the tabs keep their order (KA); each says Completed, Now or Soon
 }
 current();
 zones.forEach(s=>s.addEventListener('change',()=>{zones.forEach(o=>o.value=s.value);draw()})); draw(); setInterval(draw,30000);
 
 const tabs=[...document.querySelectorAll('.bar a[href^="#"]')],secs=tabs.map(a=>$(a.getAttribute('href')));
 let hold=0;
-function mark(){if(Date.now()<hold)return;const y=innerHeight*.45;let on=-1;secs.forEach((s,i)=>{if(s.getBoundingClientRect().top<y)on=i});
-  if(innerHeight+scrollY>=document.documentElement.scrollHeight-4)on=secs.length-1;
+function mark(){if(Date.now()<hold)return;const y=innerHeight*.45;let on=-1,best=-1e9;secs.forEach((s,i)=>{const t=s.getBoundingClientRect().top;if(t<y&&t>best){best=t;on=i}});
+  if(innerHeight+scrollY>=document.documentElement.scrollHeight-4){let low=-1e9;secs.forEach((s,i)=>{const t=s.getBoundingClientRect().top;if(t>low){low=t;on=i}})}
   tabs.forEach((a,i)=>i===on?a.setAttribute('aria-current','true'):a.removeAttribute('aria-current'))}
 tabs.forEach((a,i)=>a.addEventListener('click',()=>{hold=Date.now()+1500;tabs.forEach((b,j)=>j===i?b.setAttribute('aria-current','true'):b.removeAttribute('aria-current'))}));
 addEventListener('scroll',mark,{passive:true});mark();
