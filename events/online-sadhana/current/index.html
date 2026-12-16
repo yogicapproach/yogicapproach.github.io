@@ -107,6 +107,8 @@ footer .small{margin-top:1.8rem;font-size:1rem;color:#B9C3E4}
   th,td{padding:.7rem .6rem}
 }
 @media (max-width:380px){.bar a{padding:.45rem .45rem;font-size:.88rem}}
+.status{margin:.35rem 0 0;font-weight:600;color:var(--flame)}
+.status:empty{display:none}
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -137,9 +139,9 @@ footer .small{margin-top:1.8rem;font-size:1rem;color:#B9C3E4}
 
 <main class="wrap">
   <section class="program" id="satchandi">
-    <div class="head"><i data-moon=".14"></i><div><h2>Satchandi Mahayajna</h2><p class="when">Saturday 12 to Wednesday 16 December</p></div></div>
+    <div class="head"><i data-moon=".14"></i><div><h2>Satchandi Mahayajna</h2><p class="when">Saturday 12 to Wednesday 16 December</p><p class="status" data-prog="12-16"></p></div></div>
     <div class="body">
-      <p>Five days of mantra sadhana and readings from the Durga Saptashati, to connect with the Satchandi Mahayajna.</p>
+      <p><span data-17="Five days of mantra sadhana and readings from the Durga Saptashati, to connect with the Satchandi Mahayajna. All ten recordings are below.">Five days of mantra sadhana and readings from the Durga Saptashati, to connect with the Satchandi Mahayajna.</span></p>
 
       <h3><span data-17="Recordings">Timings and recordings</span></h3>
       <p class="place" data-17=""><label for="zone">Show times for</label> <select id="zone" class="zone"></select></p>
@@ -172,9 +174,9 @@ footer .small{margin-top:1.8rem;font-size:1rem;color:#B9C3E4}
   </section>
 
   <section class="program calm" id="ganesha">
-    <div class="head"><i data-moon=".5"></i><div><h2>Ganesha Aradhana</h2><p class="when">Thursday 17 and Friday 18 December</p></div></div>
+    <div class="head"><i data-moon=".5"></i><div><h2>Ganesha Aradhana</h2><p class="when">Thursday 17 and Friday 18 December</p><p class="status" data-prog="17-18"></p></div></div>
     <div class="body">
-      <p><span data-19="Two days of mantra sadhana with the Ganesha Atharvashirsha, and a story each evening.">Two days of mantra sadhana with the Ganesha Atharvashirsha, and a story each evening. The timings are the same as for the Satchandi sadhana.</span></p>
+      <p><span data-19="Two days of mantra sadhana with the Ganesha Atharvashirsha, and a story each evening.">Two days of mantra sadhana with the Ganesha Atharvashirsha, and a story each evening, starting Thursday 17 December. The timings are the same as for the Satchandi sadhana.</span></p>
       <h3><span data-19="Recordings">Timings</span></h3>
       <p class="place" data-19=""><label for="zone2">Show times for</label> <select id="zone2" class="zone"></select></p>
       <table>
@@ -197,7 +199,7 @@ footer .small{margin-top:1.8rem;font-size:1rem;color:#B9C3E4}
   </section>
 
   <section class="program calm" id="purnima">
-    <div class="head"><i data-moon="1"></i><div><h2>Yoga Purnima Mahayajna</h2><p class="when">Saturday 19 to Wednesday 23 December</p></div></div>
+    <div class="head"><i data-moon="1"></i><div><h2>Yoga Purnima Mahayajna</h2><p class="when">Saturday 19 to Wednesday 23 December</p><p class="status" data-prog="19-23"></p></div></div>
     <div class="body">
       <p>Five days of mantra sadhana and story readings, to connect with the Yoga Purnima Mahayajna.</p>
       <h3><span data-24="Recordings">Timings</span></h3>
@@ -296,6 +298,20 @@ function draw(){
     $('#nextLabel').textContent='The sadhanas of this season are complete';
     $('#nextWhat').textContent='The recordings are below';
   }}
+
+// which program is on: its status line says so, it comes first on the page, and its tab is marked (Nepal days)
+function current(){
+  if(!inDec()) return; const td=nepalDay(), main=$('main'), secs=[...document.querySelectorAll('.program')];
+  const fmt=d=>new Intl.DateTimeFormat('en-GB',{weekday:'long',day:'numeric',month:'long',timeZone:'Asia/Kathmandu'}).format(at(d,'12:00'));
+  const rank=[];
+  secs.forEach(sec=>{const st=sec.querySelector('.status'); const [a,b]=st.dataset.prog.split('-').map(Number);
+    const state=td<a?1:td<=b?0:2; rank.push([state,a,sec]);
+    st.textContent=state===0?(td===a?'Starting today. Going on now.':'Going on now.'):state===1?('Begins '+fmt(a)+'.'):'Completed. The recordings are below.';
+    const tab=document.querySelector(`.bar a[href="#${sec.id}"]`); if(tab){if(state===0) tab.setAttribute('aria-current','true'); else tab.removeAttribute('aria-current')}});
+  const nav=$('.bar'), join=nav.querySelector('.join');  // tabs follow the same order, so the scroll marker below stays right
+  rank.sort((x,y)=>x[0]-y[0]||x[1]-y[1]).forEach(([,,sec])=>{main.appendChild(sec); const t=nav.querySelector(`a[href="#${sec.id}"]`); if(t) nav.insertBefore(t,join)});
+}
+current();
 zones.forEach(s=>s.addEventListener('change',()=>{zones.forEach(o=>o.value=s.value);draw()})); draw(); setInterval(draw,30000);
 
 const tabs=[...document.querySelectorAll('.bar a[href^="#"]')],secs=tabs.map(a=>$(a.getAttribute('href')));
