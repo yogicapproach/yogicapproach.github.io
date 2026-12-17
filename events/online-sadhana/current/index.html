@@ -48,6 +48,7 @@ a{color:var(--link);text-underline-offset:3px}
 .bar a[aria-current]{background:var(--night);color:var(--moon)}
 .bar svg{width:18px;height:18px;flex:none}
 .bar .join{margin-left:auto}
+.bar a:not(.join){flex:1 1 auto;justify-content:center}  /* the three programs share the bar's width (KA 17 Dec) */
 .join,.bar a.join{background:var(--flame);color:var(--flame-ink);font-weight:600}
 .bar a.join:hover{background:#F7B45C}
 
@@ -97,8 +98,9 @@ footer a{color:var(--moon)}
 footer .small{margin-top:1.8rem;font-size:1rem;color:#B9C3E4}
 @media (max-width:720px){
   body{font-size:1.0625rem}
-  .bar a{padding:.5rem .6rem;font-size:.95rem}
-  .bar a:not(.join) svg,.bar .more{display:none}
+  .bar{gap:.1rem}
+  .bar a{padding:.5rem .6rem;font-size:.95rem;white-space:normal;min-width:0}  /* full names; they draw closer, then wrap only when they must */
+  .bar a:not(.join) svg{display:none}
   .night{padding-top:6.5rem}
   .sky li{font-size:.8rem;padding-bottom:calc(var(--n)*3px)}
   .sky .today span{padding:1px 5px}
@@ -108,7 +110,7 @@ footer .small{margin-top:1.8rem;font-size:1rem;color:#B9C3E4}
 }
 @media (max-width:380px){.bar a{padding:.45rem .45rem;font-size:.88rem}}
 .status{margin:.35rem 0 0;font-weight:600;color:var(--flame)}
-.bar a>span{display:flex;flex-direction:column;line-height:1.15}
+.bar a>span{display:block;line-height:1.15}  /* the name stays on ONE line (its .more part is inline); the phase sits under it (KA 17 Dec) */
 .phase{display:block;font-size:.68rem;font-weight:500;letter-spacing:.03em;opacity:.8}
 .bar a.live .phase{color:var(--flame);opacity:1;font-weight:700}
 .bar a[aria-current].live .phase{color:var(--flame)}
