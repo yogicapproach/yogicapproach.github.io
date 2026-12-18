@@ -209,12 +209,17 @@ footer .small{margin-top:1.8rem;font-size:1rem;color:#B9C3E4}
   <section class="program calm" id="purnima">
     <div class="head"><i data-moon="1"></i><div><h2>Yoga Purnima Mahayajna</h2><p class="when">Saturday 19 to Wednesday 23 December</p><p class="status" data-prog="19-23"></p></div></div>
     <div class="body">
-      <p>Five days of mantra sadhana and story readings, to connect with the Yoga Purnima Mahayajna.</p>
+      <p>Five days of mantra sadhana in the mornings and Mahamrityunjaya chanting with a havan fire in the evenings, to connect with the Yoga Purnima Mahayajna.</p>
+      <div data-24="">
+        <h3>Remember someone during the chanting</h3>
+        <p>During the evening chanting, the names you send are shown on screen, one at a time: for health, recovery, safety, or a soul that has passed. A place and a photo are optional.</p>
+        <p><a class="btn join" href="https://yalk.cc/mmj-remember-2026">Send a name to be remembered</a></p>
+      </div>
       <h3><span data-24="Recordings">Timings</span></h3>
       <p class="place" data-24=""><label for="zone3">Show times for</label> <select id="zone3" class="zone"></select></p>
       <table>
-        <thead><tr><th scope="col">Day in Nepal</th><th scope="col">Mantra sadhana</th><th scope="col">Story reading</th></tr></thead>
-        <tbody id="pdays"><tr><td colspan="3">Mantra sadhana 07:15 to 08:00 and reading 19:45 to 20:15, Nepal time (GMT +5:45), every day until 23 December.</td></tr></tbody>
+        <thead><tr><th scope="col">Day in Nepal</th><th scope="col">Mantra sadhana</th><th scope="col">Mahamrityunjaya chanting</th></tr></thead>
+        <tbody id="pdays"><tr><td colspan="3">Mantra sadhana 07:15 to 08:00 and Mahamrityunjaya chanting 19:45 to 20:15, Nepal time (GMT +5:45), every day until 23 December.</td></tr></tbody>
       </table>
     </div>
   </section>
@@ -282,8 +287,8 @@ const CODES={'Asia/Kathmandu':'NPT','Asia/Katmandu':'NPT','Asia/Kolkata':'IST','
 const tz=(x,z,l,s)=>new Intl.DateTimeFormat(l,{timeZone:z,timeZoneName:s}).formatToParts(x).find(p=>p.type==='timeZoneName').value;
 const off=(x,z)=>tz(x,z,'en-US','shortOffset');
 const code=(x,z)=>CODES[z]||['en-US','en-AU','en-GB'].map(l=>tz(x,z,l,'short')).find(c=>!/\d/.test(c))||off(x,z);
-const list=(P,days)=>days.flatMap(D=>[['Mantra sadhana',D.m],['Story reading',D.r]].map(([n,s])=>({P,n,a:at(D.d,s[0]),b:at(D.d,s[1]),rec:s[2]})));
-const sat=list('Satchandi Mahayajna',DAYS),gan=list('Ganesha Aradhana',GANESHA),pur=list('Yoga Purnima Mahayajna',PURNIMA),all=[...sat,...gan,...pur];
+const list=(P,days,ev='Story reading')=>days.flatMap(D=>[['Mantra sadhana',D.m],[ev,D.r]].map(([n,s])=>({P,n,a:at(D.d,s[0]),b:at(D.d,s[1]),rec:s[2]})));
+const sat=list('Satchandi Mahayajna',DAYS),gan=list('Ganesha Aradhana',GANESHA),pur=list('Yoga Purnima Mahayajna',PURNIMA,'Mahamrityunjaya chanting'),all=[...sat,...gan,...pur];
 
 function tense(){for(const d of [17,19,24,25]) if(now()>=at(d,'00:00')) document.querySelectorAll(`[data-${d}]`).forEach(e=>{
   const w=e.getAttribute('data-'+d); if(w) e.textContent=w; else e.hidden=true})}
@@ -314,7 +319,9 @@ function current(){
   const fmt=d=>new Intl.DateTimeFormat('en-GB',{weekday:'long',day:'numeric',month:'long',timeZone:'Asia/Kathmandu'}).format(at(d,'12:00'));
   const rank=[];
   secs.forEach(sec=>{const st=sec.querySelector('.status'); const [a,b]=st.dataset.prog.split('-').map(Number);
-    const state=td<a?1:td<=b?0:2; rank.push([state,a,sec]);
+    // completed once its last session has ended, so the next program comes first that same evening (KA 18 Dec)
+    const end=Math.max(...all.filter(s=>s.a>=at(a,'00:00')&&s.a<=at(b,'23:59')).map(s=>+s.b));
+    const state=td<a?1:now()>=end?2:0; rank.push([state,a,sec]);
     st.textContent=state===0?(td===a?'Starting today. Going on now.':'Going on now.'):state===1?('Begins '+fmt(a)+'.'):'Completed. The recordings are below.';
     const tab=document.querySelector(`.bar a[href="#${sec.id}"]`); if(tab){const lab=tab.querySelector('span'); let ph=lab.querySelector('.phase');
       if(!ph){ph=document.createElement('small');ph.className='phase';lab.appendChild(ph)} ph.textContent=['Now','Soon','Completed'][state];
