@@ -318,8 +318,15 @@ const sat=list('Satchandi Mahayajna',DAYS),gan=list('Ganesha Aradhana',GANESHA),
 function tense(){for(const d of [17,19,24,25]) if(now()>=at(d,'00:00')) document.querySelectorAll(`[data-${d}]`).forEach(e=>{
   const w=e.getAttribute('data-'+d); if(w) e.textContent=w; else e.hidden=true})}
 
+const inTime=min=>{const h=Math.floor(min/60),d=Math.floor(h/24);return d?`${d} day${d>1?'s':''} ${h%24} h`:h?`${h} h ${min%60} min`:`${min} min`};
+// the status line of the program that is on (KA 19 Dec 01:23): "Starting today. Next session starts in 5 h 50 min" between sessions,
+// "Happening now" during one; refreshed with the table every 30 s
+function progStatus(){const t=now(),td=nepalDay();document.querySelectorAll('.program .status[data-on]').forEach(st=>{
+  const [a,b]=st.dataset.prog.split('-').map(Number),S=all.filter(s=>s.a>=at(a,'00:00')&&s.a<=at(b,'23:59'));
+  const live=S.find(s=>s.a<=t&&s.b>t),nx=S.find(s=>s.a>t),pre=td===a?'Starting today. ':'';
+  st.textContent=pre+(live?'Happening now.':nx?'Next session starts in '+inTime(Math.max(1,Math.round((nx.a-t)/6e4)))+'.':'Going on now.')})}
 function draw(){
-  tense();
+  tense(); progStatus();
   const z=$('#zone').value,t=now(),next=all.find(s=>s.b>t);
   const cell=s=>{
     const when=`<b>${hm(s.a,z)} to ${hm(s.b,z)} ${code(s.a,z)}</b><span>${day(s.a,z)} Dec${off(s.a,z)===code(s.a,z)?'':', '+off(s.a,z)}</span>`;
@@ -329,7 +336,7 @@ function draw(){
   $('#days').innerHTML=rows(DAYS,sat); $('#gdays').innerHTML=rows(GANESHA,gan); $('#pdays').innerHTML=rows(PURNIMA,pur);
   if(next){
     const min=Math.round((next.a-t)/6e4),h=Math.floor(min/60),d=Math.floor(h/24);
-    const left=min<=0?'happening now':'next session in '+(d?`${d} day${d>1?'s':''} ${h%24} h`:h?`${h} h ${min%60} min`:`${min} min`);
+    const left=min<=0?'happening now':'next session in '+inTime(min);
     const place=$('#zone').selectedIndex?$('#zone').selectedOptions[0].textContent+' time':'your time';
     $('#nextLabel').textContent=next.P+': '+left;
     $('#nextWhat').textContent=`${next.n}, ${day(next.a,z,{weekday:'long'})} ${hm(next.a,z)} to ${hm(next.b,z)} ${code(next.a,z)}, ${place}`;
@@ -348,12 +355,13 @@ function current(){
     const end=Math.max(...all.filter(s=>s.a>=at(a,'00:00')&&s.a<=at(b,'23:59')).map(s=>+s.b));
     const state=td<a?1:now()>=end?2:0; rank.push([state,a,sec]);
     st.textContent=state===0?(td===a?'Starting today. Going on now.':'Going on now.'):state===1?('Begins '+fmt(a)+'.'):'Completed. The recordings are below.';
+    if(state===0)st.dataset.on='1';else delete st.dataset.on;
     const tab=document.querySelector(`.bar a[href="#${sec.id}"]`); if(tab){const lab=tab.querySelector('span'); let ph=lab.querySelector('.phase');
       if(!ph){ph=document.createElement('small');ph.className='phase';lab.appendChild(ph)} ph.textContent=['Now','Soon','Completed'][state];
       tab.classList.toggle('done',state===2); tab.classList.toggle('live',state===0)}});
   rank.sort((x,y)=>x[0]-y[0]||x[1]-y[1]).forEach(([,,sec])=>main.appendChild(sec));  // the tabs keep their order (KA); each says Completed, Now or Soon
 }
-current();
+current(); progStatus();
 zones.forEach(s=>s.addEventListener('change',()=>{zones.forEach(o=>o.value=s.value);draw()})); draw(); setInterval(draw,30000);
 
 const tabs=[...document.querySelectorAll('.bar a[href^="#"]')],secs=tabs.map(a=>$(a.getAttribute('href')));
