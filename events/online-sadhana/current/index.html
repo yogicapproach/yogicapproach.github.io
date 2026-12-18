@@ -366,6 +366,9 @@ addEventListener('scroll',mark,{passive:true});mark();
 // the ashram's own message, shown on request (KA 18 Dec); a click on the backdrop closes it
 $('#ashramOpen').addEventListener('click',()=>$('#ashram').showModal());
 $('#ashram').addEventListener('click',e=>{if(e.target===e.currentTarget)e.currentTarget.close()});
+// a link to an anchor (e.g. yalk.cc/ya-ganesha-2026-recordings) still lands on it after the tables and fonts have changed the layout above it
+if(location.hash){const go=()=>{const t=document.getElementById(decodeURIComponent(location.hash.slice(1)));if(t)t.scrollIntoView({behavior:'instant',block:'start'})};
+  addEventListener('load',()=>{go();setTimeout(go,400)});if(document.fonts)document.fonts.ready.then(go)}
 </script>
 </body>
 </html>
