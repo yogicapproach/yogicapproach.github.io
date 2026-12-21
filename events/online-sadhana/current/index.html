@@ -332,7 +332,7 @@ function draw(){
   const cell=s=>{
     const when=`<b>${hm(s.a,z)} to ${hm(s.b,z)} ${code(s.a,z)}</b><span>${day(s.a,z)} Dec${off(s.a,z)===code(s.a,z)?'':', '+off(s.a,z)}</span>`;
     if(s.b>t) return `<td class="${s===next?'up':''}">${when}${s===next?`<br><span>${s.a>t?'Next session':'Happening now'}</span>`:''}</td>`;
-    return `<td>${s.rec?`<a href="${s.rec}">Watch the recording</a>`:s.live?'<span>Ended</span>':'<span>Recording coming soon</span>'}</td>`};
+    return `<td>${s.rec?`<a href="${s.rec}">Watch the recording</a>`:s.live?'<span>Live stream complete</span>':'<span>Session complete. The recording is being processed</span>'}</td>`};
   const rows=(days,S)=>days.map((D,i)=>`<tr><th scope="row"><b>Day ${i+1}</b><span>${day(at(D.d,'12:00'),'Asia/Kathmandu')} Dec</span></th>${cell(S[2*i])}${cell(S[2*i+1])}</tr>`).join('');
   $('#days').innerHTML=rows(DAYS,sat); $('#gdays').innerHTML=rows(GANESHA,gan); $('#pdays').innerHTML=rows(PURNIMA,pur);
   if(next){
