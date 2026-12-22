@@ -15,19 +15,26 @@ housekeeping and for problems visitors report.
 
 ## Who publishes what
 
-Almost every commit on `main` is a `publish(...)` or `deploy(...)` commit from one
-of these repos. **Edit the source repo and republish; a hand edit here is
+Most commits on `main` are publishes from one of these repos. **Edit the source repo and republish; a hand edit here is
 overwritten by that repo's next publish.**
 
 | Path | Source repo | Commit subject to look for |
 |---|---|---|
-| `/` root files (`index.html`, `robots.txt`, `sitemap.xml`), `assets/`, `es/`, `ne/`, `events/`, `retreats/` | `site-root` | `deploy(site-root): <timestamp> [<sha>]` |
+| `/` root files (`index.html`, `404.html`, `sitemap.xml`, `llms.txt`), `assets/`, `es/`, `ne/`, `events/` (except `events/online-sadhana/`), `retreats/`, `en/retreats/` | `site-root` | `deploy(site-root): <timestamp> [<sha>]` |
 | `en/talks/`, `talks/` | `talks` | `publish(talks#N): ...` |
 | `sadhana/` and the readings deck under `en/sadhana/` | `navaratri-sadhana` | `publish(navaratri-sadhana#N): ...` |
 | `en/events/`, `es/events/`, `ne/events/` | `events` (through `site-root`) | `deploy(site-root): ...` |
+| `events/online-sadhana/` | `navaratri-sadhana` | `publish(navaratri-sadhana#N): ...` or `online sadhana: ... (refs ...)` |
 
-One exception: the GoatCounter snippets on the readings page were committed
-directly here. Check the source repo before overwriting them.
+Some changes were committed directly here. Check that the source repo has them
+before a publish overwrites them:
+
+- the GoatCounter snippet on the readings page under `en/sadhana/`;
+- the small cover images, graph loading change and SurveyJS cleanup under
+  `en/talks/` ([#17](https://github.com/yogicapproach/yogicapproach.github.io/pull/17));
+- `talks/sitemap.xml` and `talks/llms.txt`
+  ([#14](https://github.com/yogicapproach/yogicapproach.github.io/pull/14));
+- `robots.txt`.
 
 ## Rules for changes
 
@@ -49,11 +56,14 @@ directly here. Check the source repo before overwriting them.
 
 ## Layout
 
-- `index.html`: a short placeholder ("in the process of migrating") linking to the
-  Uruguay 2026 talks. There is no home page or shared navigation yet; the proposals
+- `index.html`: a short placeholder ("in the process of migrating") linking to
+  `en/events/` and `events/online-sadhana/`. There is no full home page or shared
+  navigation yet; the proposals
   are in [site-root#38](https://github.com/yogicapproach/site-root/issues/38).
-- `404.html`, `robots.txt`, `sitemap.xml`: Pages and SEO files. The root
-  `sitemap.xml` is an index of the per-section sitemaps.
+- `404.html`, `robots.txt`, `sitemap.xml`, `llms.txt`: Pages and SEO files. The
+  root `sitemap.xml` is an index of the per-section sitemaps.
+- `favicon.ico`, `icon.svg`, `icon-192.png`, `icon-512.png`,
+  `apple-touch-icon.png`, `site.webmanifest`: site icons and web app manifest.
 - `CNAME`: the custom domain. Do not remove or repurpose it.
 - `en/`, `es/`, `ne/`: content by language. `en/` has `events/`, `retreats/`,
   `sadhana/` and `talks/`; `es/` and `ne/` have `events/` only.
@@ -67,14 +77,17 @@ directly here. Check the source repo before overwriting them.
   are being reworked
   ([site-root#20](https://github.com/yogicapproach/site-root/issues/20)), so treat
   this layout as transitional.
-- `assets/`: shared static assets (currently `assets/2026-uruguay/`).
-- `.claude/pm/`: planning notes for Claude Code sessions. It is not site content,
-  but it is in the published tree.
+- `assets/`: shared static assets: `assets/2026-uruguay/`,
+  `assets/events-landing/` and `assets/shell/v1/` (shared header, footer, styles
+  and fonts; no page references it yet).
+- `docs/reviews/`: dated review records. They are not updated.
+- `.claude/pm/`: planning notes for Claude Code sessions. It is not site content.
+  The site does not serve it, but anyone can read it in the public repo.
 
 ## Deploy
 
 GitHub Pages, "Deploy from a branch": source `main`, path `/`, custom domain
-`yogicapproach.com` (Pages API check on 2026-11-09: `build_type: legacy`).
+`yogicapproach.com` (Pages API check on 2026-12-22: `build_type: legacy`).
 Pushing to `main` publishes; nothing else is run. `CNAME` keeps the domain.
 
 ## Feedback collector
