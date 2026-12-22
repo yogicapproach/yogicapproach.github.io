@@ -21,7 +21,7 @@ overwritten by that repo's next publish.**
 | Path | Source repo | Commit subject to look for |
 |---|---|---|
 | `/` root files (`index.html`, `404.html`, `sitemap.xml`, `llms.txt`), `assets/`, `es/`, `ne/`, `events/` (except `events/online-sadhana/`), `retreats/`, `en/retreats/` | `site-root` | `deploy(site-root): <timestamp> [<sha>]` |
-| `en/talks/`, `talks/` | `talks` | `publish(talks#N): ...` |
+| `en/talks/`, `talks/` | `talks` | `publish(talks#N): ...` or `publish: ...` |
 | `sadhana/` and the readings deck under `en/sadhana/` | `navaratri-sadhana` | `publish(navaratri-sadhana#N): ...` |
 | `en/events/`, `es/events/`, `ne/events/` | `events` (through `site-root`) | `deploy(site-root): ...` |
 | `events/online-sadhana/` | `navaratri-sadhana` | `publish(navaratri-sadhana#N): ...` or `online sadhana: ... (refs ...)` |
