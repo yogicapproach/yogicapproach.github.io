@@ -4,12 +4,12 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>End of Year Yajnas Connection: online sadhana, December 2026</title>
-<meta name="description" content="Timings, links and recordings for the online sadhana during the Satchandi Mahayajna, Ganesha Aradhana and Yoga Purnima Mahayajna, December 2026.">
+<meta name="description" content="Recordings of the online sadhana during the Satchandi Mahayajna, Ganesha Aradhana and Yoga Purnima Mahayajna, 12 to 23 December 2026.">
 <link rel="canonical" href="https://yogicapproach.com/events/online-sadhana/current/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Yogic Approach">
 <meta property="og:title" content="End of Year Yajnas Connection: online sadhana, December 2026">
-<meta property="og:description" content="Timings, links and recordings for the online sadhana during the Satchandi Mahayajna, Ganesha Aradhana and Yoga Purnima Mahayajna, December 2026.">
+<meta property="og:description" content="Recordings of the online sadhana during the Satchandi Mahayajna, Ganesha Aradhana and Yoga Purnima Mahayajna, 12 to 23 December 2026.">
 <meta property="og:url" content="https://yogicapproach.com/events/online-sadhana/current/">
 <meta property="og:image" content="https://yogicapproach.com/events/online-sadhana/preview-2026-dec.jpg">
 <meta property="og:image:width" content="1200">
@@ -132,21 +132,21 @@ dialog#ashram form{text-align:right;margin-top:1rem}
   <a href="#satchandi"><i data-moon=".14"></i><span>Satchandi<span class="more"> Mahayajna</span></span></a>
   <a href="#ganesha"><i data-moon=".5"></i><span>Ganesha<span class="more"> Aradhana</span></span></a>
   <a href="#purnima"><i data-moon="1"></i><span>Yoga Purnima</span></a>
-  <a class="join" href="https://yalk.cc/pathi-project-wag">Join</a>
+  <a class="join" href="/events/online-sadhana/" aria-label="All online sadhanas, past and coming">More</a>
 </nav>
 
 <header class="night">
   <div class="wrap">
     <h1>End of Year Yajnas Connection</h1>
-    <p class="lead">The winter yajna season has begun. Connect with it online, through mantra sadhana and story readings, as the moon grows full.</p>
+    <p class="lead">Twelve days of mantra sadhana and story readings online, to connect with the winter yajnas as the moon grew full. The season is complete, and the recordings are here.</p>
     <ol class="sky" id="sky" aria-label="The moon from 12 to 24 December 2026"></ol>
     <p class="key">December 2026. The underlined days: Satchandi sadhana 12 to 16, Ganesha Aradhana 17 and 18, Yoga Purnima 19 to 23. The moon <span data-25="was">is</span> full by the 24th.</p>
     <div class="next">
       <div aria-live="polite">
-        <p id="nextLabel">Satchandi sadhana, 12 to 16 December</p>
-        <p class="what" id="nextWhat">Mantra sadhana 07:15 and reading 19:45, Nepal time</p>
+        <p id="nextLabel">The sadhanas of this season are complete</p>
+        <p class="what" id="nextWhat">The recordings are below</p>
       </div>
-      <a class="btn join" href="https://yalk.cc/pathi-project-wag">Join</a>
+      <a class="btn join" href="https://yalk.cc/ya-wag">Hear about the next one</a>
     </div>
   </div>
 </header>
@@ -215,7 +215,7 @@ dialog#ashram form{text-align:right;margin-top:1rem}
   <section class="program calm" id="purnima">
     <div class="head"><i data-moon="1"></i><div><h2>Yoga Purnima Mahayajna</h2><p class="when">Saturday 19 to Wednesday 23 December</p><p class="status" data-prog="19-23"></p></div></div>
     <div class="body">
-      <p>Five days to connect with the Yoga Purnima Mahayajna: each morning, mantra sadhana with Mahamrityunjaya chanting and a havan fire; each afternoon, the ashram's live stream.</p>
+      <p><span data-24="Five mornings of mantra sadhana to connect with the Yoga Purnima Mahayajna, with Mahamrityunjaya chanting and a havan fire. The recordings are below.">Five days to connect with the Yoga Purnima Mahayajna: each morning, mantra sadhana with Mahamrityunjaya chanting and a havan fire; each afternoon, the ashram's live stream.</span></p>
       <div id="remember" data-24="">
         <h3>Remember someone during the chanting</h3>
         <p>During the morning chanting, the names you send are shown on screen, one at a time: for health, recovery, safety, or a soul that has passed. A place and a photo are optional.</p>
@@ -285,7 +285,7 @@ const PURNIMA=[
 // lit part of the moon on the evenings of 12 to 24 December (computed)
 const LIT=[0.106,0.171,0.248,0.336,0.431,0.533,0.636,0.737,0.829,0.908,0.965,0.996,0.997];
 // wording that changes by itself: data-17="were" on a tag replaces its text from 17 December, data-19, data-24 and data-25 from those days
-// (midnight in Nepal); an empty one hides the tag
+// (midnight in Nepal; data-24 already from the end of the last session on the 23rd); an empty one hides the tag
 // --------------------------------------------------------------------------------------------------
 const $=s=>document.querySelector(s);
 function moon(k){ // k = lit part 0..1, growing from the right
@@ -297,7 +297,7 @@ document.querySelectorAll('[data-moon]').forEach(e=>{const t=document.createElem
 
 const test=new URLSearchParams(location.search).get('now'), now=()=>test?new Date(test):new Date();
 const at=(d,t)=>new Date(`2026-12-${d}T${t}:00+05:45`);
-const nepalDay=()=>+new Intl.DateTimeFormat('en',{timeZone:'Asia/Kathmandu',day:'numeric'}).format(now());
+const nepalDay=()=>now()>=at(31,'23:59')?32:+new Intl.DateTimeFormat('en',{timeZone:'Asia/Kathmandu',day:'numeric'}).format(now());
 const inDec=()=>new Intl.DateTimeFormat('en-CA',{timeZone:'Asia/Kathmandu',year:'numeric',month:'2-digit'}).format(now())==='2026-12';
 $('#sky').innerHTML=LIT.map((k,i)=>{const d=12+i;return `<li style="--n:${i}" class="${d<24?'on':''} ${inDec()&&d===nepalDay()?'today':''}">${moon(k)}<span>${d}</span></li>`}).join('');
 
@@ -316,7 +316,7 @@ const code=(x,z)=>CODES[z]||['en-US','en-AU','en-GB'].map(l=>tz(x,z,l,'short')).
 const list=(P,days,[mo,ev]=['Mantra sadhana','Story reading'])=>days.flatMap(D=>[[mo,D.m],[ev,D.r]].map(([n,s])=>({P,n,a:at(D.d,s[0]),b:at(D.d,s[1]),rec:s[2],live:s[3]==='live'})));
 const sat=list('Satchandi Mahayajna',DAYS),gan=list('Ganesha Aradhana',GANESHA),pur=list('Yoga Purnima Mahayajna',PURNIMA,['Mahamrityunjaya chanting','Ashram live stream']),all=[...sat,...gan,...pur];
 
-function tense(){for(const d of [17,19,24,25]) if(now()>=at(d,'00:00')) document.querySelectorAll(`[data-${d}]`).forEach(e=>{
+function tense(){for(const d of [17,19,24,25]) if(now()>=(d===24?at(23,'15:45'):at(d,'00:00'))) document.querySelectorAll(`[data-${d}]`).forEach(e=>{
   const w=e.getAttribute('data-'+d); if(w) e.textContent=w; else e.hidden=true})}
 
 const inTime=min=>{const h=Math.floor(min/60),d=Math.floor(h/24);return d?`${d} day${d>1?'s':''} ${h%24} h`:h?`${h} h ${min%60} min`:`${min} min`};
@@ -348,7 +348,7 @@ function draw(){
 
 // which program is on: its status line says so, it comes first on the page, and its tab is marked (Nepal days)
 function current(){
-  if(!inDec()) return; const td=nepalDay(), main=$('main'), secs=[...document.querySelectorAll('.program')];
+  if(!inDec()&&now()<at(12,'00:00')) return; const td=nepalDay(), main=$('main'), secs=[...document.querySelectorAll('.program')];
   const fmt=d=>new Intl.DateTimeFormat('en-GB',{weekday:'long',day:'numeric',month:'long',timeZone:'Asia/Kathmandu'}).format(at(d,'12:00'));
   const rank=[];
   secs.forEach(sec=>{const st=sec.querySelector('.status'); const [a,b]=st.dataset.prog.split('-').map(Number);
