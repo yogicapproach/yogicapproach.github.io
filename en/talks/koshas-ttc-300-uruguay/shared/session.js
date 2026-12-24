@@ -26,13 +26,17 @@
   const dataFor = (lang) =>
     (lang === "en" || !I18N.en) ? I18N[lang] : deepFallback(I18N.en, I18N[lang]);
 
+  // Storage can throw (site data blocked, some webviews): never let it blank the page.
+  const safeGet = (k) => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+  const safeSet = (k, v) => { try { localStorage.setItem(k, v); } catch (e) { /* ignore */ } };
+
   /* ---- state ------------------------------------------------------------- */
   // precedence: ?lang= (shareable URL) > localStorage > navigator
   let LOCALE = (new URLSearchParams(location.search).get("lang") || "").toLowerCase() ||
-    localStorage.getItem("kosha_lang") ||
+    safeGet("kosha_lang") ||
     ((navigator.language || "").toLowerCase().startsWith("es") ? "es" : "en");
   if (!I18N[LOCALE]) LOCALE = "en";
-  localStorage.setItem("kosha_lang", LOCALE);   // persist a ?lang= choice across pages
+  safeSet("kosha_lang", LOCALE);   // persist a ?lang= choice across pages
   let THEME = document.documentElement.dataset.theme || "dark";
   let current = (location.hash.slice(1) || "overview");
 
@@ -120,11 +124,11 @@
     const b = document.getElementById("themeBtn");
     if (b) b.textContent = THEME === "dark" ? "☾" : "☀";
   }
-  function toggleTheme() { THEME = THEME === "dark" ? "light" : "dark"; localStorage.setItem("kosha_theme", THEME); applyTheme(); }
+  function toggleTheme() { THEME = THEME === "dark" ? "light" : "dark"; safeSet("kosha_theme", THEME); applyTheme(); }
 
   function setLocale(lang) {
     if (lang === LOCALE || !I18N[lang]) return;
-    LOCALE = lang; localStorage.setItem("kosha_lang", lang); D = dataFor(lang);
+    LOCALE = lang; safeSet("kosha_lang", lang); D = dataFor(lang);
     { const u = new URL(location.href); u.searchParams.set("lang", lang);   // shareable URL, keep #hash
       history.replaceState(null, "", u.pathname + u.search + location.hash); }
     paintMeta(); buildTabs(); buildControls(); go(current); injectGraphEmbed();

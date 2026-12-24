@@ -7,8 +7,6 @@
 
 **Note on This Transcript:** This document was created through human-AI collaboration using Whisper transcription technology. The original class was delivered in English with real-time Spanish translation. The translator's Spanish has been removed to leave the English master; a few phrases were reconciled against a second transcription model, using the live translator's Spanish as the authority for meaning. Setup and sound-check conversation before the class has been trimmed. While efforts have been made to ensure accuracy, transcription errors may occur. Please refer to the original video recording as the definitive source: https://youtube.com/live/eLCvXTYFnHs
 
-*New to the yoga terms in this talk? See the <a href="../../../glossary.html?lang=en" target="_blank">Glossary of Terms</a>.*
-
 ---
 
 ## Opening

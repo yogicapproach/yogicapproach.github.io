@@ -4,7 +4,7 @@
    The reusable engine (engine/portal-engine.js + resolver.js + portal-engine.css)
    knows nothing about koshas. This file is the only place koshas knowledge lives:
      - the theme toggle (shared localStorage key with koshas-notes/graph),
-     - the YouTube audio URL scheme for click-to-audio deep links,
+     - the link from a result to its passage in the transcript reader (../read/),
      - the session chip labels / footer copy for this series.
 
    Swap this file out (and index.json) and the same engine renders a different
@@ -42,6 +42,12 @@
     };
   }
 
+  /* ---- a result opens its passage in the reader: ?t= picks the paragraph, ?q= the words ---- */
+  function transcriptHref(cue) {
+    return "../read/?s=" + cue.s + "&lang=" + cue.l + "&t=" + cue.t +
+           "&q=" + encodeURIComponent(cue.x.split(/\s+/).slice(0, 12).join(" "));
+  }
+
   function boot(data) {
     // Resolver: the SHARED resolve(session, ts) interface, fed by index.json and
     // the koshas YouTube scheme. (Same contract as corpus cite.js / graph.)
@@ -52,6 +58,7 @@
     window.PortalEngine.create({
       data: data,
       resolver: resolver,
+      hrefFor: transcriptHref,
       pageSize: 25,
       dom: {
         q: "q", results: "results", status: "status", counts: "counts",

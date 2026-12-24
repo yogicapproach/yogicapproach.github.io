@@ -17,12 +17,16 @@
   const seriesFor = (lang) =>
     (lang === "en" || !SERIES.en) ? SERIES[lang] : deepFallback(SERIES.en, SERIES[lang]);
 
+  // Storage can throw (site data blocked, some webviews): never let it blank the page.
+  const safeGet = (k) => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+  const safeSet = (k, v) => { try { localStorage.setItem(k, v); } catch (e) { /* ignore */ } };
+
   // precedence: ?lang= (shareable URL) > localStorage > navigator
   let LOCALE = (new URLSearchParams(location.search).get("lang") || "").toLowerCase() ||
-    localStorage.getItem("kosha_lang") ||
+    safeGet("kosha_lang") ||
     ((navigator.language || "").toLowerCase().startsWith("es") ? "es" : "en");
   if (!SERIES[LOCALE]) LOCALE = "en";
-  localStorage.setItem("kosha_lang", LOCALE);   // persist a ?lang= choice across pages
+  safeSet("kosha_lang", LOCALE);   // persist a ?lang= choice across pages
   let THEME = document.documentElement.dataset.theme || "dark";
   let S = seriesFor(LOCALE);
 
@@ -67,10 +71,10 @@
     document.documentElement.dataset.theme = THEME;
     const b = document.getElementById("themeBtn"); if (b) b.textContent = THEME === "dark" ? "☾" : "☀";
   }
-  function toggleTheme() { THEME = THEME === "dark" ? "light" : "dark"; localStorage.setItem("kosha_theme", THEME); applyTheme(); }
+  function toggleTheme() { THEME = THEME === "dark" ? "light" : "dark"; safeSet("kosha_theme", THEME); applyTheme(); }
   function setLocale(lang) {
     if (lang === LOCALE || !SERIES[lang]) return;
-    LOCALE = lang; localStorage.setItem("kosha_lang", lang); S = seriesFor(lang);
+    LOCALE = lang; safeSet("kosha_lang", lang); S = seriesFor(lang);
     { const u = new URL(location.href); u.searchParams.set("lang", lang);   // shareable URL
       history.replaceState(null, "", u.pathname + u.search + location.hash); }
     paintMeta(); buildControls(); render();

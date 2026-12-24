@@ -7,8 +7,6 @@
 
 **Nota sobre esta Transcripción:** Este documento fue creado mediante colaboración humano-IA utilizando tecnología de transcripción Whisper. La clase original fue dictada en inglés con traducción simultánea al español en vivo. **El español que aparece aquí son las palabras del propio traductor**, tal como las dijo en la sala (limpiadas levemente de muletillas y puntuación), y no una traducción del inglés hecha después. Donde el traductor no tradujo en vivo un tramo —por tiempo, o porque el grupo ya estaba en la práctica— el texto está traducido del inglés y va marcado con ⟨tr.⟩. La conversación de prueba de sonido previa a la clase fue recortada. Si bien se han realizado esfuerzos para garantizar la precisión, pueden ocurrir errores de transcripción. Por favor, consulta la grabación original como fuente definitiva: https://youtube.com/live/eLCvXTYFnHs
 
-*¿Nuevo en los términos de yoga de esta charla? Consulta el <a href="../../../glossary.html?lang=es" target="_blank">Glosario de Términos</a>.*
-
 ---
 
 ## Apertura

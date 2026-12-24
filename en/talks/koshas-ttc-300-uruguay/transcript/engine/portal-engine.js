@@ -71,6 +71,8 @@
    * @param {function(string): string} [cfg.sessionChipLabel]  session id -> chip text.
    * @param {function(string): string} [cfg.sessionChipTitle]  session id -> chip title.
    * @param {function(string): string} [cfg.langLabel]         lang code -> short label.
+   * @param {function(object): (string|null)} [cfg.hrefFor]   cue -> link to its source, when there is
+   *        no public recording. Default: the resolver's audio link.
    * @param {function(object): string} [cfg.footerText]        payload -> footer line.
    * @param {function(object): string} [cfg.emptyHint]         payload -> browse-empty hint.
    * @returns {object} controller (mostly internal; returns { recompute, state }).
@@ -150,12 +152,13 @@
       var html = slice.map(function (cue) {
         var sid = cueSession(cue);
         var res = resolver.resolve(sid, cueStart(cue));
-        var href = (res && res.audio) ? res.audio : "#";
+        var audio = (res && res.audio) || null;
+        var href = (cfg.hrefFor && cfg.hrefFor(cue)) || audio;
         var sec = (res && res.ok) ? res.seconds : cueStart(cue);
         var spk = cueSpeaker(cue)
           ? '<span class="tp-chip tp-spk">' + escapeHtml(cueSpeaker(cue)) + "</span>"
           : "";
-        var attrs = (res && res.audio)
+        var attrs = href
           ? 'href="' + escapeHtml(href) + '" target="_blank" rel="noopener"'
           : 'href="#" aria-disabled="true"';
         return (
@@ -164,7 +167,7 @@
             '<div class="tp-hit-top">' +
               '<span class="tp-chip tp-sess">' + escapeHtml(sessionChipLabel(sid)) + "</span>" +
               langChip(cueLang(cue)) + spk +
-              '<span class="tp-chip tp-time"><span class="tp-play"></span>' + fmtTime(sec) + "</span>" +
+              '<span class="tp-chip tp-time">' + (audio ? '<span class="tp-play"></span>' : "") + fmtTime(sec) + "</span>" +
             "</div>" +
             '<p class="tp-hit-text">' + highlight(cueText(cue), terms) + "</p>" +
           "</a>"

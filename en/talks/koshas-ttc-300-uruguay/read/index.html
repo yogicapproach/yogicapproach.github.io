@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>The Five Koshas — Transcripts | TTC-300, Uruguay</title>
   <script src="marked.min.js"></script>
+  <script src="locate.js"></script>
   <style>
     * { box-sizing: border-box; margin: 0; padding: 0; }
     body { font-family: Georgia, 'Times New Roman', serif; line-height: 1.7; color: #333; max-width: 820px; margin: 0 auto; padding: 20px; }
@@ -30,10 +31,13 @@
     #content hr { border: none; border-top: 1px solid #eee; margin: 1.6em 0; }
     #content a { color: #2a6496; }
     .notice { background: #faf6ec; border: 1px solid #e5d9b8; border-radius: 8px; padding: 14px 16px; color: #6b5a2e; margin: 16px 0; font-size: .95em; }
-    /* discreet clickable timestamp -> YouTube deep-link (article stays the focus) */
-    #content a.ts { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .72em; color: #b7ac93;
-      text-decoration: none; vertical-align: .15em; margin-right: .15em; letter-spacing: .02em; }
-    #content a.ts:hover { color: #7a5c1e; }
+    /* discreet time marker (the recording is not public, so it is not a link) */
+    #content .ts { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: .72em; color: #b7ac93;
+      vertical-align: .15em; margin-right: .15em; letter-spacing: .02em; }
+    /* the passage a search result opened (locate.js) */
+    #content mark { background: #f7e3a8; color: inherit; border-radius: 3px; padding: 0 2px; }
+    #content .moment-note { color: #6b6355; font-size: .85em; font-style: italic; }
+    #content .moment { background: #faf3dc; box-shadow: -10px 0 0 #faf3dc, 10px 0 0 #faf3dc; }
     #loading { text-align: center; padding: 40px; color: #999; }
     footer { text-align: center; padding: 26px 0 10px; border-top: 1px solid #ddd; margin-top: 36px; color: #999; font-size: .85em; }
     footer a { color: #7a5c1e; }
@@ -71,17 +75,15 @@
     ];
 
     // Present as a clean article: drop the processing/meta header, and turn [mm:ss] (or [h:mm:ss])
-    // paragraph markers into DISCREET clickable YouTube deep-links (watch at that moment).
-    function toArticle(md, ytId) {
+    // paragraph markers into DISCREET time markers (locate.js opens the page at one of them).
+    function toArticle(md) {
       var i = md.indexOf("\n---");                      // strip title + processing note (first --- block)
       if (i > -1) md = md.slice(i + 4);
       md = md.replace(/\*{0,2}\[(\d{1,2}):(\d{2})(?::(\d{2}))?\]\*{0,2}\s*/g, function (_, a, b, c) {
         var sec, label;
         if (c !== undefined) { sec = (+a) * 3600 + (+b) * 60 + (+c); label = a + ":" + b + ":" + c; }
         else { sec = (+a) * 60 + (+b); label = a + ":" + b; }
-        var href = "#";
-        return '<a class="ts" href="' + href + '" target="_blank" rel="noopener" ' +
-               'title="Timestamp">' + label + "</a> ";
+        return '<span class="ts" data-t="' + sec + '">' + label + "</span> ";
       });
       return md.trim();
     }
@@ -89,7 +91,11 @@
       en: "Spanish (the translator's original spoken words) is being extracted cleanly from the session audio via the Shruti bilingual pipeline — it will appear here as the translator's own words (not a re-translation of the English), so the two can be compared.",
       es: "El español (las palabras originales de la traductora en vivo) se está extrayendo del audio de la sesión con el sistema bilingüe de Shruti — aparecerá aquí en las palabras propias de la traductora (no una re-traducción del inglés), para poder compararlas."
     };
-    var state = { session: "s1", lang: "en" };
+    var PARAGRAPH_NOTE = {
+      en: "These exact words were not found here. This is the paragraph for that moment.",
+      es: "No se encontraron aquí estas palabras exactas. Este es el párrafo de ese momento."
+    };
+    var state = { session: "s1", lang: "en", t: null, q: "" };   // t, q: a passage opened from the search
 
     function renderTabs() {
       var host = document.getElementById("sessions");
@@ -107,6 +113,8 @@
       renderTabs();
       var url = new URL(window.location);
       url.searchParams.set("s", state.session); url.searchParams.set("lang", state.lang);
+      if (state.t === null) url.searchParams.delete("t");
+      if (!state.q) url.searchParams.delete("q");
       history.replaceState(null, "", url);
       var el = document.getElementById("content");
       var meta = SESSIONS.filter(function (x) { return x.id === state.session; })[0];
@@ -117,18 +125,22 @@
       el.innerHTML = '<p id="loading">Loading…</p>';
       fetch(state.session + "-" + state.lang + ".md")
         .then(function (r) { if (!r.ok) throw 0; return r.text(); })
-        .then(function (md) { el.innerHTML = marked.parse(toArticle(md, meta.yt)); })
+        .then(function (md) {
+          el.innerHTML = marked.parse(toArticle(md));
+          if (state.t !== null) Locate.openAt(el, state.t, state.q, PARAGRAPH_NOTE[state.lang] || PARAGRAPH_NOTE.en);
+        })
         .catch(function () {
           el.innerHTML = '<div class="notice">' + ES_PENDING[state.lang === "es" ? "es" : "en"] + "</div>";
         });
     }
-    function setSession(id) { state.session = id; load(); }
-    function setLang(l) { state.lang = l; load(); }
+    function setSession(id) { state.session = id; state.t = null; state.q = ""; load(); }
+    function setLang(l) { state.lang = l; state.q = ""; load(); }   // same moment, other language
 
     (function () {
       var q = new URLSearchParams(window.location.search);
       if (q.get("s")) state.session = q.get("s");
       if (q.get("lang")) state.lang = q.get("lang");
+      if (/^\d+$/.test(q.get("t") || "")) { state.t = +q.get("t"); state.q = q.get("q") || ""; }
       load();
     })();
   </script>

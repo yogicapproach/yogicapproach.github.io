@@ -10,7 +10,11 @@
   const sid = document.body.dataset.session;
   const KOSHA_HUES = { "session-1": 18, "session-2": 35, "session-3": 190, "session-4": 255 };
 
-  let LOCALE = localStorage.getItem("kosha_lang") ||
+  // Storage can throw (site data blocked, some webviews): never let it blank the page.
+  const safeGet = (k) => { try { return localStorage.getItem(k); } catch (e) { return null; } };
+  const safeSet = (k, v) => { try { localStorage.setItem(k, v); } catch (e) { /* ignore */ } };
+
+  let LOCALE = safeGet("kosha_lang") ||
     ((navigator.language || "").toLowerCase().startsWith("es") ? "es" : "en");
   if (!SERIES[LOCALE]) LOCALE = "en";
   let THEME = document.documentElement.dataset.theme || "dark";
@@ -45,10 +49,10 @@
     document.documentElement.dataset.theme = THEME;
     const b = document.getElementById("themeBtn"); if (b) b.textContent = THEME === "dark" ? "☾" : "☀";
   }
-  function toggleTheme() { THEME = THEME === "dark" ? "light" : "dark"; localStorage.setItem("kosha_theme", THEME); applyTheme(); }
+  function toggleTheme() { THEME = THEME === "dark" ? "light" : "dark"; safeSet("kosha_theme", THEME); applyTheme(); }
   function setLocale(lang) {
     if (lang === LOCALE || !SERIES[lang]) return;
-    LOCALE = lang; localStorage.setItem("kosha_lang", lang);
+    LOCALE = lang; safeSet("kosha_lang", lang);
     paintMeta(); buildControls(); render();
   }
   function render() {
